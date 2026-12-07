@@ -70,7 +70,7 @@ threads), 32 GB RAM, 1 Gbit/s Ethernet, Ubuntu 26.04, 12 concurrent Chrome insta
 
 ### Accessibility
 
-https://github.com/danielkiely/collateral-damage/tree/main
+https://github.com/danielkiely/collateral-damage/tree/v1.0
 
 ### Set Up the Environment
 
