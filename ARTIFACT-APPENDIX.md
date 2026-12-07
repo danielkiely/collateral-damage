@@ -47,11 +47,15 @@ threads), 32 GB RAM, 1 Gbit/s Ethernet, Ubuntu 26.04, 12 concurrent Chrome insta
 
 1. OS: any OS that runs Docker. The image is Debian 12 (bookworm), `linux/amd64`. We tested
    on macOS 26.6, where the image runs under emulation and Docker prints a platform warning,
-   which is expected. The full crawl and validation (not needed for this evaluation) ran on
+   which is expected,
+   and natively on Ubuntu 22.04. The full crawl and validation (not needed for this evaluation) ran on
    Ubuntu 26.04 and need Linux, because they use OpenVPN and nftables.
 2. OS packages: installed in the image by the `Dockerfile`: Chrome for Testing 127.0.6533.119
    (the version in the paper), Xvfb 21.1.7, nftables 1.0.6, and TeX Live 2022 for figure fonts.
-3. Packaging: Docker (tested with Docker Engine 28.3). The base image is pinned by digest.
+3. Packaging: Docker (tested with Docker Engine 28.3 and 29.4). The base image is pinned by
+   digest. On Linux, the user needs access to the Docker daemon: membership in the `docker`
+   group (`sudo usermod -aG docker $USER`, then log in again or run `newgrp docker`), or run the
+   commands with `sudo`.
 4. Interpreter: Python 3.12 (3.12.16 in the image).
 5. Python packages: pinned in `requirements.txt`. The full crawl and validation also need
    commercial VPN accounts, a RIPE Atlas API key and a Censys API key.
@@ -61,7 +65,8 @@ threads), 32 GB RAM, 1 Gbit/s Ethernet, Ubuntu 26.04, 12 concurrent Chrome insta
 
 ### Estimated Time and Storage Consumption
 
-- Docker build: about 10 minutes, 3.9 GB image.
+- Docker build: about 10 minutes and a 3.9 GB image on macOS (Docker Desktop); about 3 minutes
+  and 2.5 GB on native Linux.
 - `reproduce.sh`: about 6 minutes.
 - `demo/run_demo.sh`: about 5 minutes.
 - Repository: about 450 MB (clone).
@@ -70,13 +75,14 @@ threads), 32 GB RAM, 1 Gbit/s Ethernet, Ubuntu 26.04, 12 concurrent Chrome insta
 
 ### Accessibility
 
-https://github.com/danielkiely/collateral-damage/tree/v1.0
+https://github.com/danielkiely/collateral-damage/tree/v1.1
 
 ### Set Up the Environment
 
 ```bash
 git clone https://github.com/danielkiely/collateral-damage.git
 cd collateral-damage
+git checkout v1.1
 docker build -t collateral-damage .
 ```
 
@@ -188,6 +194,16 @@ in any run. A site that fails in either baseline is left out of `phash_results.c
 code as the demo, run by `run.sh` and `phash_data_collection.sh` over every country's full
 domain list, which includes adult, gambling and piracy sites. It also needs the VPN accounts
 we no longer have. The scripts refuse to start unless `FULL_CRAWL=1` is set.
+
+### Cleaning Up
+
+On Linux, the container runs as root, so the files it writes (`out/`, `.pytest_cache/`,
+`__pycache__/`) are owned by root. To remove them without `sudo`:
+
+```bash
+docker run --rm -v "$PWD":/artifact collateral-damage \
+    sh -c 'rm -rf out .pytest_cache; find . -name __pycache__ -exec rm -rf {} +'
+```
 
 ## Limitations
 
