@@ -1,0 +1,756 @@
+{
+  "United Arab Emirates": {
+    "cc": "AE",
+    "probes": [
+      {
+        "id": 1010104,
+        "asn": 15802,
+        "ipv4_works_tag": true,
+        "coords": [
+          55.2475,
+          25.0895
+        ]
+      },
+      {
+        "id": 1005737,
+        "asn": 45102,
+        "ipv4_works_tag": true,
+        "coords": [
+          55.2985,
+          25.0705
+        ]
+      },
+      {
+        "id": 1008908,
+        "asn": 31898,
+        "ipv4_works_tag": true,
+        "coords": [
+          55.2675,
+          25.2015
+        ]
+      },
+      {
+        "id": 1009978,
+        "asn": 44578,
+        "ipv4_works_tag": true,
+        "coords": [
+          55.3005,
+          25.0715
+        ]
+      },
+      {
+        "id": 1010441,
+        "asn": 59878,
+        "ipv4_works_tag": true,
+        "coords": [
+          54.4995,
+          23.7475
+        ]
+      }
+    ]
+  },
+  "Azerbaijan": {
+    "cc": "AZ",
+    "probes": [
+      {
+        "id": 1002935,
+        "asn": 209700,
+        "ipv4_works_tag": true,
+        "coords": [
+          47.7585,
+          40.6395
+        ]
+      },
+      {
+        "id": 1005948,
+        "asn": 50371,
+        "ipv4_works_tag": true,
+        "coords": [
+          49.8395,
+          40.3515
+        ]
+      },
+      {
+        "id": 1012982,
+        "asn": 202422,
+        "ipv4_works_tag": true,
+        "coords": [
+          49.8915,
+          40.3785
+        ]
+      },
+      {
+        "id": 1012787,
+        "asn": 209360,
+        "ipv4_works_tag": true,
+        "coords": [
+          49.8915,
+          40.3805
+        ]
+      },
+      {
+        "id": 1005946,
+        "asn": 57675,
+        "ipv4_works_tag": true,
+        "coords": [
+          49.8795,
+          40.3805
+        ]
+      }
+    ]
+  },
+  "Bahrain": {
+    "cc": "BH",
+    "probes": [
+      {
+        "id": 62071,
+        "asn": 5416,
+        "ipv4_works_tag": true,
+        "coords": [
+          50.4705,
+          26.1575
+        ]
+      },
+      {
+        "id": 1015234,
+        "asn": 138915,
+        "ipv4_works_tag": true,
+        "coords": [
+          50.5785,
+          26.2195
+        ]
+      },
+      {
+        "id": 65278,
+        "asn": 5416,
+        "ipv4_works_tag": true,
+        "coords": [
+          50.5605,
+          26.0715
+        ]
+      },
+      {
+        "id": 1014330,
+        "asn": 5416,
+        "ipv4_works_tag": true,
+        "coords": [
+          50.5785,
+          26.2175
+        ]
+      },
+      {
+        "id": 53495,
+        "asn": 5416,
+        "ipv4_works_tag": true,
+        "coords": [
+          50.5015,
+          26.1995
+        ]
+      }
+    ]
+  },
+  "Belarus": {
+    "cc": "BY",
+    "probes": [
+      {
+        "id": 17271,
+        "asn": 25106,
+        "ipv4_works_tag": true,
+        "coords": [
+          27.7805,
+          53.9575
+        ]
+      },
+      {
+        "id": 1003302,
+        "asn": 31143,
+        "ipv4_works_tag": true,
+        "coords": [
+          27.5575,
+          53.8985
+        ]
+      },
+      {
+        "id": 52284,
+        "asn": 6697,
+        "ipv4_works_tag": true,
+        "coords": [
+          27.6315,
+          53.9095
+        ]
+      },
+      {
+        "id": 11012,
+        "asn": 50929,
+        "ipv4_works_tag": true,
+        "coords": [
+          30.2075,
+          55.1685
+        ]
+      },
+      {
+        "id": 25114,
+        "asn": 50345,
+        "ipv4_works_tag": true,
+        "coords": [
+          27.4875,
+          53.9495
+        ]
+      }
+    ]
+  },
+  "China": {
+    "cc": "CN",
+    "probes": [
+      {
+        "id": 62033,
+        "asn": 4808,
+        "ipv4_works_tag": true,
+        "coords": [
+          116.3185,
+          39.9985
+        ]
+      },
+      {
+        "id": 1016166,
+        "asn": 4538,
+        "ipv4_works_tag": true,
+        "coords": [
+          113.7205,
+          34.7705
+        ]
+      },
+      {
+        "id": 1010362,
+        "asn": 56045,
+        "ipv4_works_tag": true,
+        "coords": [
+          113.7205,
+          34.7685
+        ]
+      },
+      {
+        "id": 1010363,
+        "asn": 9808,
+        "ipv4_works_tag": true,
+        "coords": [
+          113.7205,
+          34.7685
+        ]
+      },
+      {
+        "id": 1014519,
+        "asn": 45090,
+        "ipv4_works_tag": true,
+        "coords": [
+          116.3875,
+          39.9115
+        ]
+      }
+    ]
+  },
+  "Egypt": {
+    "cc": "EG",
+    "probes": [
+      {
+        "id": 1015233,
+        "asn": 154177,
+        "ipv4_works_tag": true,
+        "coords": [
+          31.2485,
+          30.0485
+        ]
+      },
+      {
+        "id": 1018231,
+        "asn": 24863,
+        "ipv4_works_tag": true,
+        "coords": [
+          31.2385,
+          30.0375
+        ]
+      },
+      {
+        "id": 61129,
+        "asn": 8452,
+        "ipv4_works_tag": true,
+        "coords": [
+          31.4785,
+          30.2315
+        ]
+      },
+      {
+        "id": 1017974,
+        "asn": 8452,
+        "ipv4_works_tag": true,
+        "coords": [
+          31.2805,
+          30.1195
+        ]
+      },
+      {
+        "id": 1003469,
+        "asn": 8452,
+        "ipv4_works_tag": true,
+        "coords": [
+          31.2505,
+          30.0515
+        ]
+      }
+    ]
+  },
+  "Kazakhstan": {
+    "cc": "KZ",
+    "probes": [
+      {
+        "id": 33190,
+        "asn": 197686,
+        "ipv4_works_tag": true,
+        "coords": [
+          76.9115,
+          43.2375
+        ]
+      },
+      {
+        "id": 60023,
+        "asn": 41124,
+        "ipv4_works_tag": true,
+        "coords": [
+          71.4085,
+          51.1385
+        ]
+      },
+      {
+        "id": 1015163,
+        "asn": 9198,
+        "ipv4_works_tag": true,
+        "coords": [
+          76.9405,
+          43.2485
+        ]
+      },
+      {
+        "id": 1016910,
+        "asn": 197556,
+        "ipv4_works_tag": true,
+        "coords": [
+          65.4975,
+          44.8775
+        ]
+      },
+      {
+        "id": 1001968,
+        "asn": 29355,
+        "ipv4_works_tag": true,
+        "coords": [
+          69.5905,
+          42.3415
+        ]
+      }
+    ]
+  },
+  "Pakistan": {
+    "cc": "PK",
+    "probes": [
+      {
+        "id": 60223,
+        "asn": 23674,
+        "ipv4_works_tag": true,
+        "coords": [
+          72.9885,
+          33.6985
+        ]
+      },
+      {
+        "id": 1017335,
+        "asn": 138910,
+        "ipv4_works_tag": true,
+        "coords": [
+          73.1885,
+          31.4695
+        ]
+      },
+      {
+        "id": 64078,
+        "asn": 135407,
+        "ipv4_works_tag": true,
+        "coords": [
+          74.3605,
+          31.5215
+        ]
+      },
+      {
+        "id": 1016143,
+        "asn": 9541,
+        "ipv4_works_tag": true,
+        "coords": [
+          66.9995,
+          24.8585
+        ]
+      },
+      {
+        "id": 1015679,
+        "asn": 136174,
+        "ipv4_works_tag": true,
+        "coords": [
+          74.4305,
+          31.4615
+        ]
+      }
+    ]
+  },
+  "Russia": {
+    "cc": "RU",
+    "probes": [
+      {
+        "id": 21853,
+        "asn": 62429,
+        "ipv4_works_tag": true,
+        "coords": [
+          37.5995,
+          55.9285
+        ]
+      },
+      {
+        "id": 14608,
+        "asn": 20485,
+        "ipv4_works_tag": true,
+        "coords": [
+          39.1775,
+          51.6515
+        ]
+      },
+      {
+        "id": 30511,
+        "asn": 8470,
+        "ipv4_works_tag": true,
+        "coords": [
+          37.6275,
+          55.7775
+        ]
+      },
+      {
+        "id": 54054,
+        "asn": 35237,
+        "ipv4_works_tag": true,
+        "coords": [
+          37.6895,
+          55.6995
+        ]
+      },
+      {
+        "id": 13895,
+        "asn": 34533,
+        "ipv4_works_tag": true,
+        "coords": [
+          50.1515,
+          53.2095
+        ]
+      }
+    ]
+  },
+  "Rwanda": {
+    "cc": "RW",
+    "probes": []
+  },
+  "Saudi Arabia": {
+    "cc": "SA",
+    "probes": [
+      {
+        "id": 1014199,
+        "asn": 214329,
+        "ipv4_works_tag": true,
+        "coords": [
+          41.7015,
+          27.5215
+        ]
+      },
+      {
+        "id": 65010,
+        "asn": 41176,
+        "ipv4_works_tag": true,
+        "coords": [
+          50.1075,
+          26.4375
+        ]
+      },
+      {
+        "id": 1015936,
+        "asn": 31898,
+        "ipv4_works_tag": true,
+        "coords": [
+          39.1685,
+          21.5505
+        ]
+      },
+      {
+        "id": 65334,
+        "asn": 35753,
+        "ipv4_works_tag": true,
+        "coords": [
+          46.6785,
+          24.7095
+        ]
+      },
+      {
+        "id": 1015228,
+        "asn": 154177,
+        "ipv4_works_tag": true,
+        "coords": [
+          46.7185,
+          24.6915
+        ]
+      }
+    ]
+  },
+  "Thailand": {
+    "cc": "TH",
+    "probes": [
+      {
+        "id": 28717,
+        "asn": 45758,
+        "ipv4_works_tag": true,
+        "coords": [
+          98.3275,
+          7.7905
+        ]
+      },
+      {
+        "id": 62559,
+        "asn": 133481,
+        "ipv4_works_tag": true,
+        "coords": [
+          100.5695,
+          13.7515
+        ]
+      },
+      {
+        "id": 1001649,
+        "asn": 138524,
+        "ipv4_works_tag": true,
+        "coords": [
+          100.5695,
+          13.8115
+        ]
+      },
+      {
+        "id": 1011874,
+        "asn": 56309,
+        "ipv4_works_tag": true,
+        "coords": [
+          100.5105,
+          13.7295
+        ]
+      },
+      {
+        "id": 64094,
+        "asn": 55423,
+        "ipv4_works_tag": true,
+        "coords": [
+          100.5215,
+          13.9095
+        ]
+      }
+    ]
+  },
+  "Turkey": {
+    "cc": "TR",
+    "probes": [
+      {
+        "id": 51863,
+        "asn": 47524,
+        "ipv4_works_tag": true,
+        "coords": [
+          28.7405,
+          40.9785
+        ]
+      },
+      {
+        "id": 64875,
+        "asn": 9121,
+        "ipv4_works_tag": true,
+        "coords": [
+          29.1205,
+          40.9395
+        ]
+      },
+      {
+        "id": 1004636,
+        "asn": 201863,
+        "ipv4_works_tag": true,
+        "coords": [
+          29.3985,
+          40.8905
+        ]
+      },
+      {
+        "id": 1010681,
+        "asn": 397563,
+        "ipv4_works_tag": true,
+        "coords": [
+          29.0615,
+          40.1875
+        ]
+      },
+      {
+        "id": 1004824,
+        "asn": 211859,
+        "ipv4_works_tag": true,
+        "coords": [
+          28.9885,
+          41.0195
+        ]
+      }
+    ]
+  },
+  "Uzbekistan": {
+    "cc": "UZ",
+    "probes": [
+      {
+        "id": 65722,
+        "asn": 8193,
+        "ipv4_works_tag": true,
+        "coords": [
+          69.2985,
+          41.3785
+        ]
+      },
+      {
+        "id": 53609,
+        "asn": 28910,
+        "ipv4_works_tag": true,
+        "coords": [
+          69.2475,
+          41.3215
+        ]
+      },
+      {
+        "id": 1017514,
+        "asn": 202660,
+        "ipv4_works_tag": true,
+        "coords": [
+          69.2775,
+          41.3095
+        ]
+      },
+      {
+        "id": 53636,
+        "asn": 43533,
+        "ipv4_works_tag": true,
+        "coords": [
+          69.2185,
+          41.2105
+        ]
+      },
+      {
+        "id": 54747,
+        "asn": 39568,
+        "ipv4_works_tag": true,
+        "coords": [
+          69.2595,
+          41.2905
+        ]
+      }
+    ]
+  },
+  "Venezuela": {
+    "cc": "VE",
+    "probes": [
+      {
+        "id": 61972,
+        "asn": 61461,
+        "ipv4_works_tag": true,
+        "coords": [
+          -71.7295,
+          10.9585
+        ]
+      },
+      {
+        "id": 62736,
+        "asn": 269730,
+        "ipv4_works_tag": true,
+        "coords": [
+          -71.6115,
+          10.6405
+        ]
+      },
+      {
+        "id": 62891,
+        "asn": 264628,
+        "ipv4_works_tag": true,
+        "coords": [
+          -67.9985,
+          10.1575
+        ]
+      },
+      {
+        "id": 1005858,
+        "asn": 271791,
+        "ipv4_works_tag": true,
+        "coords": [
+          -72.2705,
+          7.7915
+        ]
+      },
+      {
+        "id": 63075,
+        "asn": 269750,
+        "ipv4_works_tag": true,
+        "coords": [
+          -71.6095,
+          10.6395
+        ]
+      }
+    ]
+  },
+  "Vietnam": {
+    "cc": "VN",
+    "probes": [
+      {
+        "id": 1008882,
+        "asn": 7552,
+        "ipv4_works_tag": true,
+        "coords": [
+          106.4815,
+          11.3285
+        ]
+      },
+      {
+        "id": 1011228,
+        "asn": 135932,
+        "ipv4_works_tag": true,
+        "coords": [
+          106.8885,
+          10.5315
+        ]
+      },
+      {
+        "id": 1011629,
+        "asn": 45903,
+        "ipv4_works_tag": true,
+        "coords": [
+          105.8485,
+          21.0215
+        ]
+      },
+      {
+        "id": 1015627,
+        "asn": 150818,
+        "ipv4_works_tag": true,
+        "coords": [
+          106.6285,
+          10.8205
+        ]
+      },
+      {
+        "id": 1013301,
+        "asn": 45899,
+        "ipv4_works_tag": true,
+        "coords": [
+          105.8475,
+          21.0175
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Editors / OS
+.idea/
+.DS_Store
+
+# Crawl output (run.sh, phash_data_collection.sh) and reproduce.sh / demo output
+scratch/
+out/
+
+# ASdb categories: licensed, not redistributed (see analysis/residential_probes.py)
+*categorized_ases.csv
