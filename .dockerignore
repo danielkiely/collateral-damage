@@ -1,0 +1,9 @@
+.git
+.venv
+.venv312
+.idea
+scratch
+out
+**/__pycache__
+*.pdf
+!results/**/*.pdf

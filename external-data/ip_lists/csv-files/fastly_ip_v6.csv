@@ -1,0 +1,3 @@
+ipv6_prefix,service
+2a04:4e40::/32,Fastly
+2a04:4e42::/32,Fastly

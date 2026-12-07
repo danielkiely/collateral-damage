@@ -1,0 +1,10 @@
+# Large data files: no line diffs
+*.dat binary
+*.gz binary
+external-data/CrUX/*.csv -diff
+external-data/SecRank/* -diff
+additional-analysis/crux-list/*.csv -diff
+additional-analysis/external-data/tranco/*.csv -diff
+results/WebObjects/web_objects.csv -diff
+results/Screenshots/*.csv -diff
+results/**/*.jsonl -diff

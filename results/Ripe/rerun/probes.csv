@@ -1,0 +1,126 @@
+probe_id,country,asn,as_name,class,asdb_labels,user_tags
+52135,Azerbaijan,39232,UNINET Uninet LLC,residential,Internet Service Provider (ISP),fibre;nat;ipv4
+53569,Azerbaijan,60258,ENGINET-AS ENGINET LLC,residential,Internet Service Provider (ISP),home;nat;ipv4;ftth;gpon;wi-fi;pppoe;probe-v4
+1005946,Azerbaijan,57675,SEANET Seabak LLC,residential,Internet Service Provider (ISP),
+1005948,Azerbaijan,50371,SEANET_IX05 Seabak LLC,residential,Internet Service Provider (ISP),
+1012765,Azerbaijan,39397,AZ-METRONET-AS Metronet LLC,residential,Internet Service Provider (ISP),cable;home;nat;ipv4;isp;homelab;pppoe;podman
+1012787,Azerbaijan,209360,bulud Bulud Telecom LLC,residential,Internet Service Provider (ISP);Software Development,fibre;office;docker
+53495,Bahrain,5416,BEYON B.S.C.,residential,Internet Service Provider (ISP),fibre;home;ipv4;gpon
+62071,Bahrain,5416,BEYON B.S.C.,residential,Internet Service Provider (ISP),
+65278,Bahrain,5416,BEYON B.S.C.,residential,Internet Service Provider (ISP),
+1014330,Bahrain,5416,BEYON B.S.C.,residential,Internet Service Provider (ISP),
+11012,Belarus,50929,"Advanced-Technology-AS Company with additional Liability ""Advanced Technology""",residential,"Internet Service Provider (ISP);Law, Business, and Consulting Services;Other",isp
+19997,Belarus,49711,FLYNET Flynet Ltd,residential,Internet Service Provider (ISP),home;nat
+25114,Belarus,50345,optitel Optitel LTD.,residential,Internet Service Provider (ISP),fibre;no-nat;dual-stack
+1000869,Belarus,43232,"TELEVID-AS16 ""KT MAZ""LLC",residential,Internet Service Provider (ISP),cable;office;no-nat;native-ipv6;dual-stack;ipv4;ipv6;isp;native-ipv4
+1000876,Belarus,42772,A1-BY-AS Unitary enterprise A1,residential,Internet Service Provider (ISP);Phone Provider,
+1003302,Belarus,31143,CosmosTV-AS COSMOS TV JLLC,residential,Internet Service Provider (ISP),
+1003500,Belarus,6697,BELPAK-AS Republican Unitary Telecommunication Enterprise Beltelecom,residential,Internet Service Provider (ISP),fibre;home;nat;ipv4;ftth;gpon;pppoe;raspberry-pi
+1004679,Belarus,59770,"GARANT-AS ""KT MAZ""LLC",residential,Internet Service Provider (ISP),cable;office;no-nat;native-ipv6;dual-stack;ipv6;isp;native-ipv4
+1014237,Belarus,6697,BELPAK-AS Republican Unitary Telecommunication Enterprise Beltelecom,residential,Internet Service Provider (ISP),
+1018005,Belarus,25106,MTSBY-AS Mobile TeleSystems JLLC,residential,Internet Service Provider (ISP),
+51162,China,56040,CMNET-GuangDong-AP - China Mobile communications corporation,residential,Internet Service Provider (ISP),fibre;home;no-nat;ipv4;ipv6;native-ipv4
+1000462,China,17623,CNCGROUP-SZ - China Unicom Shenzen network,residential,Internet Service Provider (ISP),
+1003982,China,4134,"CHINANET-BACKBONE - No.31,Jin-rong Street",residential,Internet Service Provider (ISP),
+1006022,China,4812,CHINANET-SH-AP - China Telecom (Group),residential,Internet Service Provider (ISP),fibre;home;nat;ftth;iwantbcp38compliancetesting;pppoe
+1010357,China,4837,CHINA169-Backbone - CHINA UNICOM China169 Backbone,residential,Internet Service Provider (ISP),
+1010362,China,56045,CMNET-Jiangxi-AP - China Mobile communications corporation,residential,Internet Service Provider (ISP),
+1010363,China,9808,"CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",residential,Internet Service Provider (ISP);Phone Provider,
+1011169,China,56046,CMNET-Jiangsu-AP - China Mobile communications corporation,residential,Internet Service Provider (ISP),
+1012848,China,17622,CNCGROUP-GZ - China Unicom Guangzhou network,residential,Internet Service Provider (ISP),
+1015338,China,4808,CHINA169-BJ - China Unicom Beijing Province Network,residential,Internet Service Provider (ISP),
+61129,Egypt,8452,TE-AS - IDDQD-AS,residential,Internet Service Provider (ISP),home;vdsl;ipv4;ripe-atlas-probe
+1017974,Egypt,8452,TE-AS - IDDQD-AS,residential,Internet Service Provider (ISP),
+1018223,Egypt,24863,Link Egypt (Link.NET) - Link Egypt (Link.NET),residential,Internet Service Provider (ISP),
+1018231,Egypt,24863,Link Egypt (Link.NET) - Link Egypt (Link.NET),residential,Internet Service Provider (ISP),
+645,Kazakhstan,25534,INTELSOFT-AS 10G.KZ LLC,residential,Internet Service Provider (ISP),no-nat
+23194,Kazakhstan,56568,XCOMMUNICATION-AS X-COMMUNICATION LLP,residential,Internet Service Provider (ISP),fibre;nat;native-ipv6;ipv4;ipv6;isp;x-com;kz;xcom
+60023,Kazakhstan,41124,BTCOM BTcom Infocommunications Ltd.,residential,Internet Service Provider (ISP),
+64215,Kazakhstan,35168,TNS-Plus-Core TNS-Plus LLP,residential,Internet Service Provider (ISP),
+65209,Kazakhstan,35104,KTC-AS QMOBILE JSC,residential,Internet Service Provider (ISP),cable;office;nat;ipv4;free
+1002067,Kazakhstan,208448,ttk-temirtau TTK LLP,residential,Internet Service Provider (ISP),
+1015864,Kazakhstan,9198,KAZTELECOM-AS JSC Kazakhtelecom,residential,Internet Service Provider (ISP),
+1016910,Kazakhstan,197556,Kar-Tel Kar-Tel LLC,residential,Internet Service Provider (ISP),
+1017859,Kazakhstan,41798,TTC-AS JSC Transtelecom,residential,Internet Service Provider (ISP),
+60223,Pakistan,23674,NAYATEL-PK - Nayatel (Pvt) Ltd,residential,Internet Service Provider (ISP),wireless-isp;ipv6nat;wi-fi;openwrt-3
+62224,Pakistan,38193,TWA-AS-AP - Transworld Associates (Pvt.) Ltd.,residential,Internet Service Provider (ISP),
+64078,Pakistan,135407,TES-PL-AS-AP - Trans World Enterprise Services (Private) Limited,residential,Internet Service Provider (ISP),
+65281,Pakistan,135407,TES-PL-AS-AP - Trans World Enterprise Services (Private) Limited,residential,Internet Service Provider (ISP),
+65892,Pakistan,23674,NAYATEL-PK - Nayatel (Pvt) Ltd,residential,Internet Service Provider (ISP),
+1001359,Pakistan,147302,FBPL-AS-AP - FALCON BROADBAND (PRIVATE) LIMITED,residential,Internet Service Provider (ISP),mobile;home;3g;ipv4;4g
+1014872,Pakistan,9541,CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.,residential,Internet Service Provider (ISP),home;nat;docker
+1015679,Pakistan,136174,TPCPL-AS-AP - The Professional Communications Pvt Ltd,residential,Internet Service Provider (ISP),
+1016036,Pakistan,9541,CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.,residential,Internet Service Provider (ISP),
+1016143,Pakistan,9541,CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.,residential,Internet Service Provider (ISP),
+11072,Russia,56330,"KURGAN-AS JSC ""ER-Telecom Holding""",residential,Internet Service Provider (ISP);Music and Video Industry,
+11274,Russia,21127,ZSTTKAS Joint Stock Company TransTeleCom,residential,"Buildings (Residential or Commercial);Civil Engineering Construction (Utility Lines, Roads and Bridges);Internet Service Provider (ISP);Other",nat
+13895,Russia,34533,"ESAMARA-AS JSC ""ER-Telecom Holding""",residential,Internet Service Provider (ISP),
+19195,Russia,44507,KMTN-AS JSC Kostroma Municipal Telephone Network,residential,Internet Service Provider (ISP),
+20160,Russia,35558,IZHNET-AS Izhevsk Network Technologies Ltd,residential,Internet Service Provider (ISP),cable;office;no-nat;ipv4;isp
+20727,Russia,41668,"ERTH-KAZAN-AS JSC ""ER-Telecom Holding""",residential,Internet Service Provider (ISP);Music and Video Industry,cable;home;nat;ipv4;fttb
+27180,Russia,25513,ASN-MGTS-USPD PJSC Moscow city telephone network,residential,Internet Service Provider (ISP),dsl;home;nat;adsl
+28228,Russia,196797,CityTeleNet Joint Stock Company TransTeleCom,residential,Internet Service Provider (ISP),
+50020,Russia,31363,"MOSCOW-AS JSC ""ER-Telecom Holding""",residential,Internet Service Provider (ISP);Music and Video Industry,
+53905,Russia,12389,ROSTELECOM-AS PJSC Rostelecom,residential,Internet Service Provider (ISP),
+25205,Saudi Arabia,25019,SAUDINETSTC-AS Saudi Telecom Company JSC,residential,Internet Service Provider (ISP);Online Music and Video Streaming Services;Phone Provider;Technology Consulting Services,
+55079,Saudi Arabia,25019,SAUDINETSTC-AS Saudi Telecom Company JSC,residential,Internet Service Provider (ISP);Online Music and Video Streaming Services;Phone Provider;Technology Consulting Services,fibre;ftth
+60992,Saudi Arabia,25019,SAUDINETSTC-AS Saudi Telecom Company JSC,residential,Internet Service Provider (ISP);Online Music and Video Streaming Services;Phone Provider;Technology Consulting Services,
+61863,Saudi Arabia,25019,SAUDINETSTC-AS Saudi Telecom Company JSC,residential,Internet Service Provider (ISP);Online Music and Video Streaming Services;Phone Provider;Technology Consulting Services,
+62704,Saudi Arabia,41176,SaharaNet-AS Sahara Al Jazeera Network Information Technology Company,residential,Internet Service Provider (ISP),
+64363,Saudi Arabia,25019,SAUDINETSTC-AS Saudi Telecom Company JSC,residential,Internet Service Provider (ISP);Online Music and Video Streaming Services;Phone Provider;Technology Consulting Services,
+65010,Saudi Arabia,41176,SaharaNet-AS Sahara Al Jazeera Network Information Technology Company,residential,Internet Service Provider (ISP),
+65334,Saudi Arabia,35753,ITC Etihad Salam Telecom CJSC,residential,Internet Service Provider (ISP),fibre;ftth;aces;salam;aces-nh;open_access;riyadh;neutral_host
+1007410,Saudi Arabia,35819,"Mobily-AS Etihad Etisalat, a joint stock company",residential,Internet Service Provider (ISP);Technology Consulting Services,
+1014574,Saudi Arabia,43766,MTC-KSA-AS Mobile Telecommunication Company Saudi Arabia Joint-Stock company,residential,Internet Service Provider (ISP),home;wireless-isp;5g;openwrt-3
+741,Thailand,5617,TPNET Orange Polska Spolka Akcyjna,residential,Internet Service Provider (ISP),fibre;home;nat;ipv4;ftth;double-nat;native-ipv4
+2811,Thailand,7470,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,Ltd.",residential,Internet Service Provider (ISP),fibre;office;nat
+22242,Thailand,133481,AIS-Fibre-AS-AP - AIS Fibre,residential,Internet Service Provider (ISP),
+28717,Thailand,45758,TTBP-AS-AP - Triple T Broadband Public Company Limited,residential,Internet Service Provider (ISP),
+61097,Thailand,24378,ENGTAC-AS-TH-AP - Total Access Communication PLC.,residential,Internet Service Provider (ISP),
+1001649,Thailand,138524,TTBP-AS-AP - Triple T Broadband Public Company Limited,residential,Internet Service Provider (ISP),fibre;home;native-ipv6;dual-stack;ipv4;ipv6;ftth;cgn;raspberry-pi
+1005596,Thailand,131445,AIS3G-2100-AS-AP - Advance Wireless Network,residential,Internet Service Provider (ISP);Other;Phone Provider,
+1007644,Thailand,9335,NTPCL-AS-AP - National Telecom Public Company Limited,residential,Internet Service Provider (ISP),native-ipv6;dual-stack;ipv4;ipv6;hackerspace
+1009865,Thailand,17552,TRUEONLINE-AS-AP - True Online,residential,"Internet Service Provider (ISP);Law, Business, and Consulting Services",fibre;ipv4
+1014722,Thailand,9931,NTPCL-AS-AP - National Telecom Public Company Limited,residential,Internet Service Provider (ISP),
+19302,Turkey,198208,KKTCTELEKOMDAIRESI KKTC Telekom,residential,Internet Service Provider (ISP),office;nat
+20019,Turkey,9121,TTNet Turk Telekomunikasyon Anonim Sirketi,residential,Internet Service Provider (ISP),fibre;home
+50228,Turkey,29399,RAMTEK-AS Ramtek Telekomunikasyon Hizmetleri Sanayi Ve Ticaret Limited Sirketi,residential,Internet Service Provider (ISP),
+50282,Turkey,202130,BIDA-TR1 Bida Teknoloji Hizmetleri A.S.,residential,Internet Service Provider (ISP),
+55449,Turkey,206163,TBTNET-TELEKOM TBTNET TELEKOM LTD. STI.,residential,Internet Service Provider (ISP),fibre;home;nat;ipv4;cgn;gpon;native-ipv4
+1006699,Turkey,12735,ASTurkNet TurkNet Iletisim Hizmetleri A.S.,residential,Internet Service Provider (ISP),
+1011098,Turkey,206271,FATIHUNLU-TR Fatih Unlu,residential,Internet Service Provider (ISP);Online Informational Content;Other,
+1012126,Turkey,47524,AS-TURKSAT Turksat Uydu Haberlesme Kablo TV ve Isletme A.S.,residential,Electronics and Computer Components;Internet Service Provider (ISP),cable
+1016632,Turkey,34984,TELLCOM-AS Superonline Iletisim Hizmetleri A.S.,residential,Internet Service Provider (ISP),
+15505,United Arab Emirates,15802,DU-AS1 Emirates Integrated Telecommunications Company PJSC,residential,Internet Service Provider (ISP),
+64529,United Arab Emirates,15802,DU-AS1 Emirates Integrated Telecommunications Company PJSC,residential,Internet Service Provider (ISP),
+1000245,United Arab Emirates,5384,EMIRATES-INTERNET EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC,residential,Internet Service Provider (ISP);Phone Provider,fibre;home;ipv4;ipv6;ftth;gpon;turris-omnia
+1003912,United Arab Emirates,15802,DU-AS1 Emirates Integrated Telecommunications Company PJSC,residential,Internet Service Provider (ISP),fibre;home;nat;ftth
+1007575,United Arab Emirates,15802,DU-AS1 Emirates Integrated Telecommunications Company PJSC,residential,Internet Service Provider (ISP),
+1010104,United Arab Emirates,15802,DU-AS1 Emirates Integrated Telecommunications Company PJSC,residential,Internet Service Provider (ISP),fibre;ipv4
+53636,Uzbekistan,43533,"ASGALSTELECOM OOO ""Gals Telecom""",residential,Internet Service Provider (ISP),
+54747,Uzbekistan,39568,ASIA-WIRELESS ASIA WIRELESS GROUP MChJ QK,residential,Internet Service Provider (ISP),
+62043,Uzbekistan,8193,"BRM-AS ""Uzbektelekom"" Joint Stock Company",residential,Internet Service Provider (ISP),gpon
+64610,Uzbekistan,59706,"RWC ""RUBICON WIRELESS COMMUNICATION"" JSC",residential,Internet Service Provider (ISP),
+64742,Uzbekistan,8193,"BRM-AS ""Uzbektelekom"" Joint Stock Company",residential,Internet Service Provider (ISP),home;dual-stack;ftth
+65722,Uzbekistan,8193,"BRM-AS ""Uzbektelekom"" Joint Stock Company",residential,Internet Service Provider (ISP),fibre;gpon
+1018530,Uzbekistan,8193,"BRM-AS ""Uzbektelekom"" Joint Stock Company",residential,Internet Service Provider (ISP),fibre;home;nat;native-ipv6;dual-stack;ftth;gpon;mikrotik;pppoe
+32877,Venezuela,61461,AS61461 - Airtek Solutions C.A.,residential,Internet Service Provider (ISP),fibre;home;ftth;gpon;probe-v3
+60458,Venezuela,263771,"AS263771 - IP NET, C.A.",residential,Internet Service Provider (ISP),home;nat;vdsl;ipv4;cgn;rf-backhaul
+61233,Venezuela,269820,AS269820 - FULL DATA COMUNICACIONES C.A.,residential,Internet Service Provider (ISP),fibre;home;nat;ipv4;ftth;free;cgn;gpon;native-ipv4;no-ipv6;fulldata
+61625,Venezuela,269730,AS269730 - TECNOVEN SERVICES CA,residential,Internet Service Provider (ISP),
+62891,Venezuela,264628,"AS264628 - CORPORACION FIBEX TELECOM, C.A.",residential,Internet Service Provider (ISP),
+63075,Venezuela,269750,AS269750 - Gandalf Comunicaciones C.A.,residential,Internet Service Provider (ISP),
+64466,Venezuela,21826,AS21826 - Corporacion Telemic C.A.,residential,Internet Service Provider (ISP);Other;Radio and Television Providers,fibre;ipv4;ftth;double-nat;isp;gpon;no-ipv6
+65232,Venezuela,263703,AS263703 - VIGINET C.A,residential,Internet Service Provider (ISP),
+1006771,Venezuela,269832,AS269832 - MDS TELECOM C.A.,residential,Internet Service Provider (ISP),
+1016673,Venezuela,264778,AS264778 - TotalCom Venezuela C.A.,residential,Internet Service Provider (ISP),
+20750,Vietnam,131429,MOBIFONE-AS-VN - MOBIFONE Corporation,residential,"Buildings, Repair, Maintenance (Pest Control, Landscaping, Cleaning, Locksmiths, Car Washes, etc);Internet Service Provider (ISP);Law, Business, and Consulting Services;Phone Provider",fibre;home
+54440,Vietnam,18403,FPT-VN - FPT Telecom Company,residential,Internet Service Provider (ISP),office;dual-stack;ipv4;ipv6;ftth;pppoe
+55753,Vietnam,7552,VIETEL-AS-AP - Viettel Group,residential,Internet Service Provider (ISP),
+64251,Vietnam,18403,FPT-VN - FPT Telecom Company,residential,Internet Service Provider (ISP),office;dual-stack;ipv4;ipv6;ftth;pppoe
+1000379,Vietnam,45899,VNPT-AS-VN - VNPT Corp,residential,Internet Service Provider (ISP),
+1006856,Vietnam,45899,VNPT-AS-VN - VNPT Corp,residential,Internet Service Provider (ISP),home;known-ipv6-issues;no-ipv6;docker
+1008882,Vietnam,7552,VIETEL-AS-AP - Viettel Group,residential,Internet Service Provider (ISP),
+1009020,Vietnam,45899,VNPT-AS-VN - VNPT Corp,residential,Internet Service Provider (ISP),
+1017949,Vietnam,18403,FPT-VN - FPT Telecom Company,residential,Internet Service Provider (ISP),
+1018393,Vietnam,18403,FPT-VN - FPT Telecom Company,residential,Internet Service Provider (ISP),

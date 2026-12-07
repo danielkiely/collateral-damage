@@ -1,0 +1,1469 @@
+country,domain,measurement_ids,vpn_ip,vpn_asn,exit_ip,probes_answered,comparable,match_any,residential_answered,residential_comparable,match_residential,vpn_only
+Azerbaijan,https://fapello.com,232622746,104.20.18.21,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://www.diziizle.now,232622757,104.21.28.31,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://ehtiras.ru,232622775,95.216.244.240,24940,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://www.testbook.az,232622788,104.21.33.100,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://play.google.com,232622796,142.251.157.7,15169,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://goafaz.com,232622813,104.21.61.208,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://mod.gov.az,232622823,,,186.247.187.23,6,False,False,True,False,False,False
+Azerbaijan,https://www.musavat.com,232623135,109.71.252.39,58087,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://lent.az,232623293,104.26.13.162,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://v1.y2mate.nu,232623299,88.80.22.81,33837,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://maheir.com,232623331,104.21.23.195,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://www.hdfilmizle.to,232623362,172.67.163.83,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://qubam.az,232623400,95.216.244.240,24940,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://business.umico.az,232623419,162.159.141.21,13335,186.247.187.23,6,True,True,True,True,True,False
+Azerbaijan,https://filmmakinesi.to,232623446,104.26.7.119,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.leylam.blog,232623455,217.182.197.116,16276,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://e-derslik.edu.az,232623469,172.67.193.115,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.txnhh.com,232623478,104.18.38.234,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://es.erome.com,232623491,185.102.217.65,60068,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.apornvideo.com,232623525,172.67.174.156,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.taxes.gov.az,232623573,31.170.236.166,206977,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://ok.xxx,232623617,104.26.8.232,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://policies.google.com,232623620,172.217.23.142,15169,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://balam.az,232623625,172.67.182.52,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.zipfilmizle.com,232623635,104.21.74.223,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.imdb.com,232623659,18.165.63.27,16509,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://minval.az,232623708,172.67.188.32,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://tr.freemeteo.com,232623738,188.40.137.145,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://imo.az,232623765,172.67.150.216,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://olimp.10lineloto.tv,232623790,172.67.209.123,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://music.apple.com,232623795,146.75.3.6,54113,186.247.187.23,5,True,False,True,True,False,False
+Azerbaijan,http://ehtiras.ru,232623801,95.216.244.240,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://filmix.my,232623810,104.26.13.146,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://en.wikipedia.org,232623822,185.15.59.224,14907,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://ahh.az,232623831,172.67.142.89,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.sinemalar.com,232623841,18.165.72.89,16509,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://heyat.az,232623850,185.253.219.219,50673,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://axar.az,232623858,104.26.10.98,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://lalafo.com,232623871,172.66.147.6,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://momxl.com,232623878,172.67.142.232,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://auth.scribd.com,232623887,104.18.36.145,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://s1.chess-results.com,232623894,144.76.114.39,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://app.onepoint.az,232623901,104.21.68.51,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.trdiziizle.tv,232623918,172.67.68.141,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.autonet.az,232623928,167.71.44.101,14061,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.yaeby.work,232623942,185.132.178.204,49981,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://dzen.ru,232623954,95.163.218.220,47764,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://globalinfo.az,232623960,104.21.6.78,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://kinogo.ec,232623970,104.18.22.56,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.selcuksportshd.is,232623986,104.21.58.199,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://indiaxnxx.net,232623998,104.21.22.119,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.imdb.com,232624006,18.244.85.140,16509,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://eroom.isb.az,232624022,94.20.142.51,215148,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://fastdl.app,232624032,172.67.69.174,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.flashscore.com.ua,232624050,188.92.44.105,52130,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.ntvspor.net,232624058,104.20.46.89,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://e-gov.az,232624066,185.96.124.225,200729,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://yabancidizi.so,232624136,172.67.145.188,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.flashscorekz.com,232624148,188.92.44.105,52130,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://muallim.edu.az,232624162,,,186.247.187.23,5,False,False,True,False,False,False
+Azerbaijan,https://www2.hm.com,232624441,92.122.16.75,16625,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,http://nurum.az,232624466,95.216.244.240,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://bina.az,232624482,172.66.40.212,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://hot.noodlemagazine.com,232624496,185.149.135.5,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.dizibox.live,232624510,104.26.6.108,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://az.siberianhealth.com,232624527,195.209.88.155,34879,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://bizimyol.info,232624554,104.26.3.97,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://poki.com,232624571,104.18.144.9,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://steamcommunity.com,232624580,92.122.16.222,16625,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://deniz.az,232624591,95.216.244.240,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.trims.edu.az,232624605,172.67.218.240,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.aiscore.com,232624621,172.66.162.43,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://tr.wikipedia.org,232624635,185.15.59.224,14907,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://tr.xhamster.com,232624643,104.16.3.81,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.freeshop.az,232624651,104.21.92.123,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.work.az,232624664,172.67.146.173,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://news.milli.az,232624675,104.26.13.219,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://abxxx.com,232624686,91.227.144.63,50245,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.sarmasdolas.me,232624705,104.26.0.139,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://dizipal2034.com,232624717,104.21.13.218,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://cdn.ak2yy.com,232624729,45.133.44.2,39572,186.247.187.23,4,True,True,True,True,True,False
+Azerbaijan,https://mp3.big.az,232624741,172.67.146.14,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://sefan.ru,232624756,77.222.61.60,44112,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://justintv.co,232624770,172.67.143.189,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://ukdevilz.com,232624784,185.149.135.5,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.rabitabank.com,232624798,104.18.9.53,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://jobs.glorri.az,232624813,172.67.73.71,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.azercell.com,232624826,5.191.90.102,31721,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://pharmonline.az,232624842,172.67.217.79,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.gsmarena.com,232624857,148.251.96.211,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,http://sevek.az,232624880,95.216.244.240,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.tranimeizle.io,232624893,104.21.27.75,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://m.tabor.ru,232624907,185.12.125.52,50214,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://free-dating4you.com,232624917,104.21.80.183,13335,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://www.xvideos.com,232624935,89.222.127.6,60068,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://canimaz.com,232624947,95.216.227.161,24940,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://ekabinet.dim.gov.az,232624961,,,186.247.187.23,5,False,False,True,False,False,False
+Azerbaijan,https://translate.google.com,232625046,172.217.21.238,15169,186.247.187.23,5,True,True,True,True,True,False
+Azerbaijan,https://apps.e-health.gov.az,232625065,,,186.247.187.23,5,False,False,True,False,False,False
+Bahrain,https://www.pornhat.com,232625175,104.26.5.214,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.xporn.tv,232625182,172.67.75.97,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://snaptik.app,232625187,104.18.23.79,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://almanahj.com,232626080,199.85.209.22,22612,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,http://ict.bhavansbahrain.com,232626095,174.141.233.42,32613,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.xe.com,232626106,99.84.9.4,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://gcc.luluhypermarket.com,232626117,104.18.40.47,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.fut.gg,232626130,104.18.5.135,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://xhamster1.desi,232626147,104.21.90.167,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.goal.com,232626159,2.16.158.227,20940,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://es.erome.com,232626173,79.127.134.225,212238,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://xhchannel.com,232626187,45.144.149.48,39572,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://blackboard.uob.edu.bh,232626193,99.84.9.86,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://hqporn.xxx,232626201,188.114.96.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.maxfashion.com,232626211,104.17.88.82,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://myanimelist.net,232626218,23.54.81.99,20940,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://xnxx.com.se,232626237,188.114.96.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.wsj.com,232626246,3.175.86.113,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.flashscore.mobi,232626252,172.66.136.22,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.save70.com,232626268,107.154.142.143,19551,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://umingle.com,232626281,104.18.29.111,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://mydesi.sbs,232626294,172.67.143.93,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://ge.xhonline.blog,232626311,45.144.150.213,39572,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.moviesda.red,232626335,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.lookmovie2.to,232626353,193.142.147.109,213438,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://amp.xnxx.com,232626369,152.233.100.11,60068,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://learn.reboot01.com,232626389,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://javtiful.com,232626412,172.67.73.74,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://chaturbate.com,232626442,104.19.161.95,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://workspaces.alsalambank.com,232626455,45.60.65.8,19551,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://koselarab.com,232626466,172.67.175.216,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://spankbang.com,232626483,104.19.239.156,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://sa.investing.com,232626493,104.18.32.151,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://rule34video.com,232626502,190.115.31.243,59692,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.wattpad.com,232626513,52.84.150.61,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.freepik.com,232626526,23.54.81.122,20940,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://m.betking.com,232626540,104.18.36.145,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.redwap.me,232626546,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://m.gsmarena.com,232626555,148.251.96.211,24940,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://web.whatsapp.com,232626574,57.144.121.32,32934,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://hamariweb.com,232626583,104.20.40.53,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://xxxbp.tv,232626593,38.54.3.92,138915,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://theporndude.com,232626602,104.20.39.187,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.joyalukkas.com,232626613,199.232.81.124,54113,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.justice.gov,232626623,184.25.90.14,16625,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://scholar.google.com,232626633,192.178.202.106,15169,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://ar.myfriendshipquiz.com,232626645,172.67.71.179,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://s.viifwjox.com,232626654,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://alzallaqboys.org,232626664,5.189.173.222,51167,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://hdtodayz.to,232626672,172.241.213.98,395954,187.13.190.40,4,True,False,True,True,False,False
+Bahrain,https://kick.com,232626681,162.159.235.122,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://genius.com,232626690,104.18.23.208,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.amazon.com,232626695,184.29.29.56,16625,187.13.190.40,4,True,False,True,True,False,False
+Bahrain,https://lexus.com.bh,232626706,108.138.199.115,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://asurascans.com,232626754,188.114.96.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://c.alooytv12.xyz,232626759,104.21.9.114,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://sexalarab.com,232626765,172.66.167.9,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://bpexch.live,232626772,104.18.31.68,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.flipkart.com,232626779,2.19.193.160,20940,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.espncricinfo.com,232626785,104.116.245.90,20940,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://b.alooytv13.xyz,232626793,188.114.96.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://fngml.com,232626799,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://ar.stripchat.com,232628339,104.17.117.12,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://en1.savefrom.net,232628344,104.20.20.139,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://growsafeadmin.com,232628351,173.231.216.203,54641,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://pornone.com,232628432,104.26.14.226,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.watch-movies.com.pk,232628435,188.114.96.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.midasbuy.com,232628441,43.174.250.222,139341,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.booking.com,232628446,52.84.45.106,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.gekso.org,232628450,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://drive.google.com,232628453,142.251.208.238,15169,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://bahrain-goldprice.com,232628458,172.93.106.39,23470,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.5movierulz.claims,232628467,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://lichess.org,232628471,104.20.23.26,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.sexyvideoindian.com,232628475,104.18.29.198,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.mathrubhumi.com,232628479,99.84.9.83,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.fsiblog5.com,232628483,172.67.135.30,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.noor-book.com,232628488,104.20.31.180,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://en.wikipedia.org,232628492,185.15.58.224,14907,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://evexxx.com,232628496,172.67.128.224,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://sxyprn.com,232628501,172.67.193.88,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.ewa.bh,232628504,63.33.150.102,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://asd.pics,232628508,104.21.16.212,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.dailymotion.com,232628512,3.174.170.51,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://3gpking.name,232628517,188.114.96.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://ogomovies.net.pk,232628520,185.66.141.111,200514,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://area51.porn,232628525,188.114.96.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://steamdb.info,232628530,172.66.175.250,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.sex.com,232628534,18.197.237.236,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.stc.com.bh,232628539,104.18.29.8,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://casino.bet365.com,232628543,104.18.32.61,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://play.blooket.com,232628547,104.18.22.11,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.polytechnic.bh,232628552,108.132.236.20,16509,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.bhojpurisex.site,232628557,172.67.73.163,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.playstation.com,232628562,23.37.191.3,16625,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://c.alooytv9.xyz,232628568,188.114.97.6,13335,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://www.scribd.com,232628572,199.232.82.152,54113,187.13.190.40,4,True,True,True,True,True,False
+Bahrain,https://legal.nepalconsular.gov.np,232628609,103.140.1.204,139256,187.13.190.40,4,True,True,True,True,True,False
+Belarus,https://www.reddit.com,232628643,151.101.205.140,54113,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.xnxx-ru.com,232628651,104.18.42.152,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://kinogo.li,232628656,78.108.181.20,62160,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://newton.by,232628662,95.130.83.164,60330,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.marko.by,232628668,178.159.47.23,202090,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://animevost.org,232628672,188.114.96.0,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://lesta.ru,232628675,5.8.69.100,210756,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.deviantart.com,232628683,54.192.138.110,16509,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://luch.by,232628691,178.159.46.36,202090,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://sparrow.press,232628698,185.71.67.229,43298,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://searchfloor.org,232628704,172.67.184.173,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://m.doramatv.one,232628709,190.115.31.171,59692,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://wartank.ru,232628717,178.72.157.165,49505,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://peramoga.by,232628720,195.50.6.169,60330,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.belinvestbank.by,232628728,194.62.64.137,51365,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://tl.rulate.ru,232628734,95.129.238.170,57724,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://by.tutu.travel,232628742,178.248.234.61,51115,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://geely.by,232628777,87.232.64.99,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://ustaliy.ru,232628781,176.123.171.118,29182,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://zorkanews.by,232628792,178.124.138.97,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://mail.ru,232628796,89.221.239.1,47764,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://site.yummyani.me,232628800,104.21.81.165,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://market.yandex.ru,232628807,87.250.250.22,13238,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://m.nashamoda.by,232628817,45.87.219.10,60591,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://go.pornohdx.top,232628824,46.105.130.216,16276,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.playground.ru,232628832,212.42.38.200,50313,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://promo.maxline.by,232628838,172.66.165.126,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.profinance.ru,232629394,81.177.34.158,8342,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.sovsport.ru,232629431,188.72.103.4,215013,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://1000.menu,232630281,157.90.235.23,24940,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://ibank.bsb.by,232630283,91.149.164.135,211263,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://chatgpt.com,232630286,104.18.32.47,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.alfabank.by,232630290,178.172.160.72,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.russianfood.com,232630293,45.157.162.37,50340,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://news1.mydoramalive.com,232630295,104.21.48.78,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://lk.landing.a1.by,232630299,37.17.95.116,42772,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.instagram.com,232630302,57.144.244.34,32934,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://velesmoda.ru,232630304,93.125.48.192,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://xcadr.online,232630307,38.244.145.222,51852,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://kinovasek.net,232630310,103.65.231.179,207728,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://infourok.ru,232630314,178.248.232.117,51115,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.wattpad.com,232630331,52.84.150.61,16509,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://azbyka.ru,232630334,95.129.237.155,57724,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://rt.pornhub.com,232630356,66.254.114.41,29789,200.162.146.2,9,True,True,True,True,True,False
+Belarus,https://www.mts.by,232630359,217.21.61.177,25106,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://5element.by,232630362,178.163.224.216,205820,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://context.reverso.net,232630375,104.18.8.175,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://litgorod.ru,232630377,178.248.239.240,51115,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.bbc.com,232630393,151.101.204.81,54113,200.162.146.2,9,True,True,True,True,True,False
+Belarus,https://catalog.onliner.by,232630397,178.124.129.14,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://q.24xxx.men,232630401,104.21.72.64,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://nashaniva.com,232630404,104.21.83.221,13335,200.162.146.2,5,True,True,True,True,True,False
+Belarus,https://theins.ru,232630407,172.66.162.126,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://ru.savefrom.net,232630409,109.248.18.209,215670,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://case-battle.tv,232630413,172.67.223.5,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.kleinanzeigen.de,232630417,23.47.124.161,20940,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://cumci.com,232630420,188.114.96.0,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://e.mail.ru,232630433,94.100.180.215,47764,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://autolight.by,232630438,178.172.211.36,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://usolie.info,232630441,81.163.21.47,50340,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://pdd.by,232630459,178.172.136.158,12406,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://e-aversev.by,232630462,93.125.48.7,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://regions.ru,232630500,185.178.208.150,57724,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://rutracker.net,232630510,172.67.136.246,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://onlinebrest.by,232630517,178.172.201.124,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://kinogo.media,232630540,172.67.210.237,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://blizko.by,232630547,178.172.172.93,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://bii.by,232630557,185.179.81.139,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://androidapplications.store,232631356,164.132.240.89,16276,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://topwar.ru,232631365,185.178.208.188,57724,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://kolodischi.by,232631372,193.176.183.124,202090,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.litres.ru,232631381,193.26.19.105,61306,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.ozon.ru,232631409,185.73.194.82,44386,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://kinovibe.vip,232631431,172.67.180.175,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://zoobazar.by,232631437,188.114.96.0,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://sakhalinmedia.ru,232631442,95.129.237.41,57724,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://m.business-gazeta.ru,232631448,178.248.239.234,51115,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://nebo.mobi,232631453,95.143.186.115,49505,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://e621.net,232631460,104.20.31.112,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://en.wikipedia.org,232631465,185.15.59.224,14907,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.booking.com,232631470,54.192.138.115,16509,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://m.vz.ru,232631478,80.249.131.71,49505,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://razlozhi.ru,232631495,95.213.159.170,49505,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://progoroduhta.ru,232631504,81.163.21.47,50340,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://librusec.pro,232633424,104.21.6.148,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://dzen.ru,232633439,95.163.218.220,47764,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.sports.kz,232633474,190.115.31.161,59692,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://ctv.by,232633514,178.124.138.112,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://muzofond.fm,232633540,185.191.196.20,42244,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://litboom.ru,232633558,45.80.69.33,198610,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://m.sport-express.ru,232633564,95.129.236.96,57724,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://shop.by,232633655,93.85.84.87,6697,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://pm.by,232633681,104.18.10.137,13335,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://wow.mat6tube.com,232633724,185.73.221.244,32338,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://m.iamcook.ru,232633734,212.41.21.92,49505,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://www.deepseek.com,232633747,3.173.21.63,16509,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://realt.by,232633777,95.130.83.164,60330,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://sefon.pro,232633789,178.162.165.72,60781,200.162.146.2,10,True,True,True,True,True,False
+Belarus,https://support.google.com,232633792,142.250.102.138,15169,200.162.146.2,10,True,True,True,True,True,False
+China,https://petkit.cn,232633834,203.107.60.192,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://oppomobile.com,232633846,106.3.18.141,23724,186.247.47.173,10,True,True,True,True,True,False
+China,https://yandex.ru,232633861,77.88.44.55,13238,186.247.47.173,10,True,True,True,True,True,False
+China,https://360kuai.com,232633874,36.99.171.171,4134,186.247.47.173,10,True,True,True,True,True,False
+China,https://wldmarket.com,232633890,109.244.64.109,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://oray.net,232633906,47.110.142.43,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://netease.com,232633919,115.236.118.54,58461,186.247.47.173,10,True,True,True,True,True,False
+China,https://neixin.cn,232633942,153.43.59.125,54994,186.247.47.173,10,True,False,True,True,False,False
+China,https://12306.cn,232633971,171.109.103.144,138169,186.247.47.173,10,True,False,True,True,False,False
+China,https://todesk.com,232633991,106.55.68.160,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://flash.cn,232634037,112.95.6.138,135061,186.247.47.173,10,True,False,True,True,False,False
+China,https://voiparound.com,232634062,185.53.179.145,206834,186.247.47.173,10,True,True,True,True,True,False
+China,https://qcloud.com,232634078,43.140.1.158,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://dui.ai,232634090,47.97.215.233,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://qxwz.com,232634108,59.110.244.181,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://toutiao.com,232634121,122.14.229.39,133119,186.247.47.173,10,True,True,True,True,True,False
+China,https://zhuanstatic.com,232634142,81.70.70.31,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://qquanquan.com,232634160,39.97.20.194,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://aisee.tv,232634177,120.132.126.148,58466,186.247.47.173,10,True,True,True,True,True,False
+China,https://cedock.com,232634189,103.229.215.183,138950,186.247.47.173,10,True,True,True,True,True,False
+China,https://sjtu.edu.cn,232634212,202.120.2.119,4538,186.247.47.173,10,True,True,True,True,True,False
+China,https://xycdn.com,232634230,116.132.216.132,4837,186.247.47.173,10,True,True,True,True,True,False
+China,https://yunxindns.com,232634242,119.0.71.52,139203,186.247.47.173,10,True,True,True,True,True,False
+China,https://huya.com,232634259,119.91.210.247,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://content-autofill.googleapis.com,232634275,172.217.116.4,15169,186.247.47.173,10,True,True,True,True,True,False
+China,https://bing.net,232634286,204.79.197.200,8068,186.247.47.173,10,True,True,True,True,True,False
+China,https://cnxos.com,232634299,47.237.186.64,45102,186.247.47.173,10,True,True,True,True,True,False
+China,https://sogo.com,232634314,43.129.152.150,132203,186.247.47.173,10,True,False,True,True,False,False
+China,https://ksosoft.com,232634343,39.156.80.225,9808,186.247.47.173,10,True,True,True,True,True,False
+China,https://amemv.com,232634355,122.14.229.129,133119,186.247.47.173,10,True,True,True,True,True,False
+China,https://cloudcsp.com,232634380,218.12.76.171,4837,186.247.47.173,10,True,True,True,True,True,False
+China,https://114dns.com,232634402,120.26.251.67,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://people.com.cn,232634432,49.7.133.88,23724,186.247.47.173,10,True,True,True,True,True,False
+China,https://youtube.com,232634453,142.250.198.206,15169,186.247.47.173,10,True,True,True,True,True,False
+China,https://comodoca.com,232634462,91.199.212.90,48447,186.247.47.173,10,True,True,True,True,True,False
+China,https://wpscdn.cn,232634472,121.36.74.228,55990,186.247.47.173,10,True,True,True,True,True,False
+China,https://microsoft.com,232634481,150.171.110.70,8075,186.247.47.173,10,True,True,True,True,True,False
+China,https://alipay.com.cn,232634494,110.76.8.255,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://tmall.com,232634514,59.82.44.30,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://allsaintsmusic.com,232634535,101.246.176.239,4847,186.247.47.173,10,True,False,True,True,False,False
+China,https://cytxl.com.cn,232634550,36.140.64.98,9808,186.247.47.173,10,True,True,True,True,True,False
+China,https://appvipshop.com,232634562,14.119.64.132,4134,186.247.47.173,10,True,True,True,True,True,False
+China,https://migames.com,232634578,120.133.33.154,4808,186.247.47.173,10,True,True,True,True,True,False
+China,https://ztgame.com,232634867,1.117.135.35,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://dreame.tech,232634987,47.100.230.63,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://tudou.com,232634996,106.11.43.215,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://1rtb.com,232635039,106.75.39.29,4808,186.247.47.173,10,True,True,True,True,True,False
+China,https://xbase.cloud,232635090,155.102.4.13,24429,186.247.47.173,10,True,False,True,True,False,False
+China,https://weibocdn.com,232635113,49.7.37.18,23724,186.247.47.173,10,True,True,True,True,True,False
+China,https://pkoplink.com,232635120,47.119.112.27,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://digitalassetlinks.googleapis.com,232635196,172.217.116.4,15169,186.247.47.173,10,True,True,True,True,True,False
+China,https://huan.tv,232635246,139.224.212.103,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://passwordsleakcheck-pa.googleapis.com,232635256,172.217.116.4,15169,186.247.47.173,10,True,True,True,True,True,False
+China,https://dgsltx.com,232635277,106.120.163.171,23724,186.247.47.173,10,True,True,True,True,True,False
+China,https://csc108.com,232635314,218.247.130.151,4808,186.247.47.173,10,True,False,True,True,False,False
+China,https://faceu.com,232635339,47.94.108.134,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://ixigua.com,232635423,122.14.229.123,133119,186.247.47.173,10,True,True,True,True,True,False
+China,https://skysrt.com,232635496,119.29.102.28,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://sm-tc.cn,232635568,114.55.165.132,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://amazonaws.com,232635645,166.117.149.112,16509,186.247.47.173,10,True,True,True,True,True,False
+China,https://cnzz.com,232635699,59.82.60.44,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://snssdk.com,232635780,122.14.229.127,133119,186.247.47.173,10,True,True,True,True,True,False
+China,https://huoshan.com,232635849,122.14.229.112,133119,186.247.47.173,10,True,True,True,True,True,False
+China,https://meitustat.com,232635883,121.36.17.7,55990,186.247.47.173,10,True,True,True,True,True,False
+China,https://cl2009.com,232635902,47.101.19.103,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://y4n.cn,232635917,150.158.219.71,45090,186.247.47.173,10,True,True,True,True,True,False
+China,https://alipay.com,232635960,110.75.130.45,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://eebbk.net,232635986,39.108.123.92,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://thclouds.com,232636020,1.56.98.184,4837,186.247.47.173,10,True,True,True,True,True,False
+China,https://soso.com,232636053,43.153.249.87,132203,186.247.47.173,10,True,True,True,True,True,False
+China,https://baike.com,232636141,122.14.229.17,133119,186.247.47.173,10,True,True,True,True,True,False
+China,https://sinastorage.com,232636177,116.133.8.118,4837,186.247.47.173,10,True,True,True,True,True,False
+China,https://hxkba.com,232636194,183.131.12.201,58461,186.247.47.173,10,True,True,True,True,True,False
+China,https://jsonsilo.com,232636253,172.67.139.209,13335,186.247.47.173,10,True,True,True,True,True,False
+China,https://17zuoye.com,232636285,106.3.143.7,4808,186.247.47.173,10,True,True,True,True,True,False
+China,https://tencent-cloud.com,232636387,0.0.0.1,,186.247.47.173,10,True,True,True,True,True,False
+China,https://qianwen.com,232636490,49.7.41.188,23724,186.247.47.173,10,True,True,True,True,True,False
+China,https://meitu.com,232636590,124.70.109.158,55990,186.247.47.173,10,True,True,True,True,True,False
+China,https://firebaseinstallations.googleapis.com,232636650,172.217.115.4,15169,186.247.47.173,10,True,True,True,True,True,False
+China,https://18.cn,232636737,114.67.67.188,4811,186.247.47.173,10,True,True,True,True,True,False
+China,https://laiqukankan.com,232636804,42.186.215.27,45062,186.247.47.173,10,True,True,True,True,True,False
+China,https://ccb.com,232636817,119.36.223.89,4837,186.247.47.173,10,True,True,True,True,True,False
+China,https://voiceads.cn,232636845,114.118.64.21,4808,186.247.47.173,10,True,True,True,True,True,False
+China,https://android-context-data.googleapis.com,232636878,172.217.119.4,15169,186.247.47.173,10,True,True,True,True,True,False
+China,https://cvte.com,232636922,47.102.225.200,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://360-game.net,232636968,211.151.194.134,23724,186.247.47.173,10,True,True,True,True,True,False
+China,https://agora.io,232637080,47.75.155.102,45102,186.247.47.173,10,True,False,True,True,False,False
+China,https://yahoo.com,232637128,74.6.231.20,36646,186.247.47.173,10,True,True,True,True,True,False
+China,https://mgtv.com,232637171,47.94.132.186,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://qidian.com,232637197,129.226.106.13,132203,186.247.47.173,10,True,True,True,True,True,False
+China,https://acgvideo.com,232637242,58.220.29.72,137697,186.247.47.173,10,True,True,True,True,True,False
+China,https://jd.com,232637278,106.39.171.134,23724,186.247.47.173,10,True,True,True,True,True,False
+China,https://thsi.cn,232637295,122.224.107.239,58461,186.247.47.173,10,True,True,True,True,True,False
+China,https://alicdn.com,232637355,115.238.23.240,58461,186.247.47.173,10,True,True,True,True,True,False
+China,https://bsgslb.cn,232637416,183.61.189.213,134763,186.247.47.173,10,True,True,True,True,True,False
+China,https://ihaique.net,232637464,203.107.60.192,37963,186.247.47.173,10,True,True,True,True,True,False
+China,https://finclip.com,232637522,116.178.78.215,4837,186.247.47.173,10,True,True,True,True,True,False
+China,https://izatcloud.net,232637578,161.189.173.187,135629,186.247.47.173,10,True,True,True,True,True,False
+China,https://kuai-ying.com,232637625,103.102.202.37,4808,186.247.47.173,10,True,True,True,True,True,False
+China,https://etoote.com,232637699,47.100.126.117,37963,186.247.47.173,10,True,True,True,True,True,False
+Egypt,https://islamqa.info,232637783,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://m.soundcloud.com,232637812,52.85.118.19,16509,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.directforgames.com,232637821,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://oyo4d.com,232637824,139.45.197.118,9002,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.downloadcomputergames.net,232637830,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://mftlms.host,232637836,162.0.222.123,22612,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.mediafire.com,232637843,104.18.214.225,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://zoom.us,232637846,170.114.52.2,209242,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://an1.com,232637850,172.235.235.56,63949,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://xnxx-aflam.com,232637853,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.elwatannews.com,232637857,172.66.162.184,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://camo3blog.com,232637860,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://foulabook.com,232637865,104.21.83.94,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://novelbin.com,232637867,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.kooora.com,232637874,2.21.69.105,20940,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://al-ain.com,232637880,104.18.16.233,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://bosta.co,232637888,35.246.146.248,396982,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://xarxx.video,232637895,208.122.220.239,27589,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://zeta.animerco.org,232637903,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.naralsex.com,232637906,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.alibaba.com,232637913,2.16.190.171,16625,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://inform.manpower.gov.eg,232637918,62.139.5.133,36992,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.egypttelegraph.com,232637927,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://apkpure.com,232637930,172.66.147.132,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://sport.elwatannews.com,232637935,104.20.33.34,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.qfilm.tv,232637959,172.67.186.127,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://s.viifwjox.com,232637963,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://timesprayer.com,232637967,50.6.198.206,31898,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.smartacademy-eg.com,232637971,104.26.12.99,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://fil.pornhub.com,232638009,66.254.114.41,29789,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.nti.sci.eg,232638018,41.65.222.225,36992,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://es.erome.com,232638023,79.127.134.229,212238,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.zwjate.com,232638029,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.zanussi.com.eg,232638034,35.180.216.162,16509,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://newextranet.etisalat.com.eg,232638040,41.222.129.100,36992,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://support.google.com,232638043,172.217.18.110,15169,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://e-hentai.org,232638123,172.66.140.62,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.kooora-sport.com,232638131,54.235.210.28,14618,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://sproutgigs.com,232638135,104.20.17.42,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://notebooklm.google.com,232638138,142.250.181.110,15169,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://yzwtz.com,232638141,104.18.38.34,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.nosi.gov.eg,232638148,172.66.163.176,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://nafezly.com,232638153,104.21.15.124,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.filgoal.com,232638159,172.66.139.12,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://sexmotarjam.com,232638168,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://m.hqporner.com,232638183,172.67.165.59,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://rkv1.com,232638230,139.45.197.115,9002,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://it.pornhub.com,232638241,66.254.114.41,29789,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://m.gsmarena.com,232638250,148.251.96.211,24940,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.lg.com,232638264,2.16.188.85,16625,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.tradingview.com,232638275,18.161.97.7,16509,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://teacher.emis.gov.eg,232638288,156.200.91.41,8452,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://pixeldrain.com,232638297,203.23.179.11,137409,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://snaptik.app,232638707,104.18.23.79,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://larozza.lol,232638715,172.67.171.21,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://tuktukhd.com,232638728,104.21.74.94,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://moe.gov.eg,232638733,20.50.42.6,8075,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://elearning.oi.edu.eg,232638744,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://privacy.eu.criteo.com,232638753,178.250.7.170,44788,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.goodreads.com,232638763,3.160.196.112,16509,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://araby.co,232638768,104.21.50.200,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://fedusu.deltateach.com,232638777,209.126.2.196,40021,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://open.spotify.com,232638783,199.232.83.42,54113,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://gemini.google.com,232638792,142.251.151.2,15169,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://gsharepanel.pdns.ps,232638801,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://ar.wikipedia.org,232638805,185.15.58.224,14907,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.xvideos2.com,232638814,104.18.32.171,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.fpo.xxx,232638828,31.133.222.2,50245,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://twister.porn,232638839,173.224.114.236,30083,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://hentairead.com,232638845,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://winjigo-ejs.moe.gov.eg,232638856,40.118.102.174,8075,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://accounts.google.com,232638866,74.125.206.84,15169,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://taypharmacies.com,232638873,172.67.196.239,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://iccku.com,232638886,45.133.44.1,39572,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://mr-ahmed-adel.com,232638894,172.67.173.99,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.almaany.com,232638907,104.26.4.140,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://v5.shahidmosalsalat.business,232638933,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.xnxx.com,232638964,152.233.100.5,60068,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://tagned.mod.gov.eg,232638998,62.117.41.15,25576,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.aldiwan.net,232639005,172.67.68.217,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://text2gains.com,232639038,76.13.159.3,47583,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://x3arabi.com,232639053,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://tye.ahwaktv.net,232639068,172.67.211.75,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.albayan.ae,232639086,3.174.255.29,16509,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://checkout.payermax.com,232639097,3.160.188.67,16509,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://omar-sherbeni.com,232639107,162.254.33.152,22612,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://vio-la.com,232639116,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://tdb2.tanta.edu.eg,232639123,193.227.17.23,2561,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.arbada.com,232639143,172.67.68.214,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://livehd77.pro,232639157,54.235.210.28,14618,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://eg.me.logisticsbackoffice.com,232639165,104.18.43.197,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://arab-xn.com,232639560,188.114.97.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://smartlearning.must.edu.eg,232639567,41.33.39.75,8452,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://music.apple.com,232639570,2.20.112.33,6762,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://elcinema.com,232639576,157.90.201.215,24940,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://buc.melimu.com,232639588,52.212.67.10,16509,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://aboutmsr.com,232639601,188.114.96.6,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://abxxx.com,232639609,91.227.144.63,50245,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://hd1.brstej.com,232639623,104.21.11.206,13335,187.14.227.14,4,True,True,True,True,True,False
+Egypt,https://www.imdb.com,232639634,3.164.177.34,16509,187.14.227.14,4,True,True,True,True,True,False
+Kazakhstan,https://cdn.ak2yy.com,232639694,45.133.44.2,39572,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://hitomi.la,232639710,185.165.169.231,200651,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://one.google.com,232639720,142.251.14.100,15169,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://trashbox.ru,232639818,5.53.121.218,50340,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://wayground.com,232639829,54.192.97.22,16509,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://kz.oriflame.com,232639836,2.16.158.251,20940,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://rutracker.net,232639847,188.114.97.3,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://drivemusic.club,232639858,193.42.110.119,60144,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,http://zarul.kz,232639868,185.120.77.49,203087,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://did.gov.kz,232639874,195.12.106.39,15549,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://author.today,232639895,95.129.233.200,57724,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://anime.2blokino.ru,232640085,185.235.130.213,204601,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://top-radio.ru,232640101,193.233.15.56,42745,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://almaty.hh.kz,232640120,178.88.114.118,9198,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://s.viifwjox.com,232640139,188.114.96.3,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://yk.kz,232640156,104.26.5.15,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://qyzmet.kz,232640174,188.114.97.3,13335,186.247.176.2,8,True,True,True,True,True,False
+Kazakhstan,https://m.qazaq.porn,232640189,172.67.194.92,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.woman.ru,232640211,195.226.222.205,44310,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.hltv.org,232640232,104.18.41.212,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://ok.ru,232640255,5.61.21.121,47764,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://inkaraganda.kz,232640305,185.234.114.224,211971,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://eotinish.kz,232640360,195.12.109.29,15549,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://cdn.gfpxw.com,232640391,45.133.44.1,39572,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://pyppo.com,232640398,172.64.145.116,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://adilet.zan.kz,232640404,195.12.106.44,15549,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://stan.kz,232640431,104.26.1.96,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://upl.uz,232640480,38.180.234.122,58061,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://schools.kundelik.kz,232640526,195.12.112.35,15549,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.chess.com,232640556,104.18.137.67,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://turkystan.kz,232640589,194.146.42.52,202958,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://5namaz.com,232640633,185.114.247.107,9123,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://kinovod.pro,232640665,185.109.48.87,58061,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://ru.mult-porno.team,232640722,190.2.153.216,49981,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://nash-dom2.su,232640756,212.109.199.133,29182,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.drom.ru,232640817,185.65.149.115,51115,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://lipetsknews.ru,232640854,185.175.45.70,50340,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://rule34video.com,232641006,190.115.31.243,59692,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://login.kundelik.kz,232641033,195.12.112.35,15549,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://s1.doramalend.tv,232641061,82.221.128.140,50613,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://balabaqsha.snation.kz,232641092,172.67.134.105,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://qazpost.kz,232641127,185.252.192.18,211644,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://finance.mail.ru,232641163,90.156.232.127,47764,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://ua.onlinetestpad.com,232642968,104.21.50.74,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://acredit.kz,232642980,104.18.21.146,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://market.yandex.ru,232642997,87.250.250.22,13238,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://krisha.kz,232643009,185.143.129.34,204706,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://inbusiness.kz,232643082,185.121.82.178,207333,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://suncar-pdd.kz,232643091,195.49.210.17,48716,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://mcpehub.org,232643098,45.95.201.247,205125,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.rustore.ru,232643106,95.163.61.31,47764,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://learn.twinsfun.com,232643116,104.26.14.56,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://zaimer.kz,232643128,194.76.18.1,50756,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://xhamster19.com,232643137,185.207.236.10,39572,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://rutor.info,232643148,193.46.255.29,47890,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.mk.ru,232643157,85.193.70.155,48399,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://activ.kz,232643172,2.78.58.139,29355,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://4pda.to,232643180,104.20.39.144,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://fonbets.kz,232643190,188.114.97.3,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://promotion.kaspi.kz,232643216,194.187.245.140,35673,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://anime1.best,232643227,176.123.7.205,200019,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.pin-up0m7.com,232643233,45.80.110.223,209242,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://tamshy-nury.kz,232643280,213.130.74.155,201993,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://ubet.kz,232643291,188.0.150.131,35104,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://androidapplications.store,232643302,164.132.240.89,16276,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://ru.dotabuff.com,232643309,104.20.25.166,13335,186.247.176.2,8,True,True,True,True,True,False
+Kazakhstan,https://wartank.ru,232643320,178.72.157.165,49505,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://ru.pinterest.com,232643329,23.192.115.11,16625,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://s.viiequgl.com,232643334,172.67.147.59,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://irecommend.ru,232643342,188.246.231.116,49505,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://e-hentai.org,232643350,172.66.140.62,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.bilimclass.kz,232643357,104.26.11.202,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://stihi.ru,232643362,178.248.237.208,51115,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.hentai.name,232643373,104.21.94.179,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://5mod.ru,232643382,185.178.208.158,57724,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.essenseurope.kz,232643389,217.198.116.221,34222,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://prochepetsk.ru,232643400,212.41.26.243,50340,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://omarket.kz,232643407,95.56.225.194,9198,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://id.vk.ru,232643416,95.213.56.1,47541,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://janitorai.com,232643421,172.64.151.229,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://apps.apple.com,232643425,146.75.123.6,54113,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://liter.kz,232643432,185.121.82.25,207333,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://news1.mydoramalive.com,232643438,172.67.181.188,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.turmush.kg,232643449,212.42.122.2,8449,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://x2pos.com,232643491,77.243.81.37,48716,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://x.ahen.me,232643499,85.192.27.163,210644,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://20k52z6.noodlemagazine.com,232643505,185.149.135.5,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.flip.kz,232643532,89.218.105.114,9198,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www1.ru,232643642,109.172.116.37,29182,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.threads.com,232643669,57.144.244.192,32934,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://www.gismeteo.ru,232643690,31.172.76.57,48018,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://iccup.com,232643724,172.67.195.154,13335,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://muzoi.net,232643764,185.80.234.41,204601,186.247.176.2,9,True,True,True,True,True,False
+Kazakhstan,https://gooool365.org,232643795,91.223.103.47,197561,186.247.176.2,9,True,True,True,True,True,False
+Pakistan,https://www.exportleftovers.com,232644114,23.227.38.74,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://chromewebstore.google.com,232644190,172.253.134.101,15169,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://historicalpoint.com,232644259,191.101.228.254,47583,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://pm.officeally.com,232644327,74.63.185.196,13649,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.brandsinnpk.com,232644398,23.227.38.74,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://mobnexhub.com,232644412,172.67.200.21,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://ads.google.com,232644432,74.125.200.139,15169,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://play.google.com,232644462,142.251.153.7,15169,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://thexh.live,232644537,45.144.150.220,39572,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://punjab.gov.pk,232644620,103.226.216.120,59323,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://n2paypk.com,232644683,172.67.163.77,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.haier.com,232644734,163.171.99.45,54994,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://00y888.com,232644810,104.18.26.248,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.mkvmoviespoint.frl,232644886,172.67.161.34,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://en-pk.svestonwatches.com,232645144,23.227.38.74,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://xnxx.health,232645148,172.66.149.49,13335,187.40.236.5,6,True,True,True,True,True,False
+Pakistan,https://www.researchgate.net,232645160,104.18.41.9,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://sunbet10.live,232645197,13.248.213.45,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.amazon.com,232645262,23.212.108.87,16625,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://servis.pk,232645321,23.227.38.65,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://duckduckgo.com,232645374,20.204.244.192,8075,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://winrush-app.com,232645446,103.224.212.210,133618,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://chasevalue.pk,232645519,23.227.38.32,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://dpmis.punjab.gov.pk,232645581,103.226.216.103,59323,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.whatmobile.com.pk,232645643,172.67.68.213,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://fapclub.vip,232645703,104.21.95.121,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://cashier.paygrid.world,232645782,104.18.11.248,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://chat.ssrchat.com,232645823,104.18.21.119,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://jang.com.pk,232645837,104.18.86.101,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://poki.com,232645838,104.18.144.9,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.speedtest.net,232645841,104.17.147.22,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.crazygames.com,232645885,104.17.123.62,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://search.yahoo.com,232645952,13.228.238.251,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.connect.net.pk,232646022,115.42.65.248,132165,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://lolpol2.com,232646083,172.67.209.48,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.mydesi2.net,232646147,104.21.60.249,13335,187.40.236.5,9,True,True,True,True,True,False
+Pakistan,https://www.investing.com,232646213,172.64.155.105,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://xhamster2.com,232646276,185.207.236.1,39572,187.40.236.5,7,True,True,True,True,True,False
+Pakistan,https://lok-lok.cc,232646336,99.86.18.96,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://drive.google.com,232646639,74.125.68.113,15169,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.cricbuzz.com,232646696,23.212.108.30,16625,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.tiktok.com,232646753,23.52.73.195,20940,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://portal.tamashaweb.com,232646813,119.160.12.42,45669,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.288win3.com,232646875,104.18.31.27,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://mistore.pk,232646936,23.227.38.32,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://airtime.codapayments.com,232647003,166.117.110.179,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.truepeoplesearch.com,232647070,104.20.21.225,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://bolly4u.sarl,232647152,104.21.11.124,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://bagallery.com,232647167,23.227.38.65,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.roblox.com,232648432,128.116.46.3,22697,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://theavocado.pk,232648434,172.67.156.211,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://webxh.today,232648476,45.144.150.230,39572,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://9mod.com,232648492,172.67.72.186,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://otieu.com,232648542,104.18.42.140,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://gbts.pmrugb.gov.pk,232648548,179.61.189.188,47583,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://wegotexposed.vip,232648553,172.67.128.47,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://meet.google.com,232648559,142.251.150.5,15169,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://d3deq5qikj3tig.cloudfront.net,232648567,18.161.190.84,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://edition.cnn.com,232648571,151.101.67.5,54113,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.666p999.com,232648578,138.113.225.131,54994,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.freepik.com,232648585,23.213.0.201,20940,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.desitales2.com,232648622,104.26.14.212,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://xhamster44.desi,232648659,172.67.188.135,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://a.wcapp7.com,232648668,43.156.12.80,132203,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://xhamster3.com,232648680,172.67.145.195,13335,187.40.236.5,9,True,True,True,True,True,False
+Pakistan,https://my.yasex.lol,232648689,5.196.186.249,16276,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://bc.co,232648694,104.18.29.29,13335,187.40.236.5,6,True,True,True,True,True,False
+Pakistan,https://sssinstagram.com,232648707,104.26.3.165,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://bodynbody.com,232648713,23.227.38.65,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://pectaa.ppfpress.com,232648729,103.163.254.143,140210,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://bit.ly,232648737,67.199.248.10,396982,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://gold.razer.com,232648750,23.212.254.9,20940,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.hbl.com,232648769,45.60.79.176,19551,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.cz777e.com,232648781,104.18.26.248,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://climateinternship.pk,232648801,104.21.21.237,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.urdupoint.com,232648823,104.26.6.27,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://9animetv.to,232648833,104.21.83.186,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://pay.cashpay.cc,232648853,13.249.213.56,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.dailymotion.com,232648872,18.67.181.98,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.zc777b.com,232648886,18.161.179.46,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://xhlive.net,232648893,104.17.117.12,13335,187.40.236.5,6,True,True,True,True,True,False
+Pakistan,https://support.google.com,232648909,74.125.200.102,15169,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://vidikids.com,232648924,104.21.41.172,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://portal.isp.edu.pk,232648934,172.67.71.6,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.hushpuppies.com.pk,232648948,23.227.38.74,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://dachicky.com,232648961,104.21.48.62,13335,187.40.236.5,6,True,True,True,True,True,False
+Pakistan,https://phonecase.pk,232648976,23.227.38.65,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://viefaucet.com,232648987,172.67.70.132,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://123movienow.cc,232649004,13.33.88.125,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://8171.bisp.gov.pk,232649020,172.67.190.163,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://joinpakarmy.gov.pk,232649043,210.56.0.3,,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://dhe1aznx7ju8i.cloudfront.net,232649060,54.192.116.154,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://www.flightaware.com,232649076,104.18.37.179,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://apply.sts.net.pk,232649096,3.0.188.225,16509,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://pmrrp.nitb.gov.pk,232649112,203.101.184.100,9541,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://watchanimeworld.net,232649125,104.21.0.147,13335,187.40.236.5,10,True,True,True,True,True,False
+Pakistan,https://partner.cxtreme.pk,232649134,203.101.172.42,9541,187.40.236.5,10,True,True,True,True,True,False
+Russia,https://goldapple.ru,232649179,46.235.188.133,34879,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://naukatv.ru,232649191,82.148.20.65,50340,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://m.beboo.ru,232649208,185.129.102.57,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.xvv1deos.com,232649219,104.18.32.65,13335,45.74.22.42,8,True,True,True,True,True,False
+Russia,https://otzovik.com,232649226,31.41.158.200,49505,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.vzsar.ru,232649234,185.178.208.126,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.mvideo.ru,232649245,185.71.67.88,43298,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.kaluga-poisk.ru,232649257,,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://stparts.ru,232649313,95.129.234.53,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://mvoo.ru,232649316,91.228.225.174,29182,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.pepper.ru,232649318,51.250.113.140,200350,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.deepseek.com,232649329,3.173.21.63,16509,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://ilibrary.ru,232649334,,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://ggsel.net,232649458,178.248.238.29,51115,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://sp.tomica.ru,232649488,31.24.24.43,49814,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://realty.yandex.ru,232649497,172.30.0.1,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://www.zr.ru,232649528,104.20.37.69,13335,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://fivepost.ru,232649560,193.232.108.16,44704,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://mdolls.mobi,232649693,65.108.37.187,24940,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://janitorai.com,232649786,104.18.36.27,13335,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://doram-ru.org,232649811,145.63.137.72,211381,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://finance.uchi.ru,232649851,89.221.238.253,47764,45.74.22.42,9,True,True,True,True,True,False
+Russia,https://en.wikipedia.org,232649876,185.15.59.224,14907,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://rzd-bonus.ru,232649893,185.71.67.111,43298,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://news.mail.ru,232649909,95.163.61.53,47764,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://a.zazaza.me,232649956,186.2.163.44,59692,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://botinok.porn,232649997,88.208.55.164,39572,45.74.22.42,8,True,True,True,True,True,False
+Russia,https://wow.mat6tube.com,232650031,185.73.221.244,32338,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://accounts.google.com,232650076,192.178.223.84,15169,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://lordserials.fan,232650099,185.115.33.204,50132,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://pari.ru,232650111,91.221.164.236,201706,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://stopgame.ru,232650125,95.129.236.170,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://ru.mult-porno.team,232650132,190.2.153.216,49981,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://reshak.ru,232650159,185.178.208.165,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://disk.360.yandex.ru,232650195,172.30.0.1,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://senkuro.me,232650272,185.178.208.170,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://trial-sport.ru,232650287,178.248.236.160,51115,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://archiveofourown.org,232650293,104.20.8.2,13335,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://lichess.org,232650302,104.20.23.26,13335,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.kinoafisha.info,232650306,95.129.236.15,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.faceit.com,232650318,193.41.200.102,59835,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.ivi.ru,232650367,80.67.43.33,57629,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://litmarket.ru,232650406,132.243.176.57,51115,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://link.alfabank.ru,232650432,217.12.102.30,15632,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.pozdravok.com,232650438,89.248.192.88,49505,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://360.yandex.ru,232650442,172.30.0.1,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://m.sport-express.ru,232650450,95.129.236.96,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://amurmedia.ru,232650453,95.129.237.41,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.futbin.com,232650462,104.16.242.69,13335,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://nash-dom2.su,232650475,212.109.199.133,29182,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://sex-studentki.live,232650485,104.21.17.184,13335,45.74.22.42,8,True,True,True,True,True,False
+Russia,https://direct.yandex.ru,232650491,172.30.0.1,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://chatgpt.com,232650495,172.64.155.209,13335,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.nalog.gov.ru,232651239,172.30.0.1,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://primpress.ru,232651246,188.127.241.104,56694,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://msh.vm.yaklass.ru,232651256,109.238.88.251,201706,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://sisu.xboxlive.com,232651267,104.103.64.10,1299,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://actimg.heytapimg.com,232651272,103.103.244.130,151373,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://msk1.ru,232651282,195.19.220.26,44310,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://music.apple.com,232651290,23.197.160.33,16625,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.vedomosti.ru,232651296,185.65.148.33,51115,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://dzen.ru,232651306,95.163.218.220,47764,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://pogovorim.by,232651314,185.66.69.31,6697,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.flashscorekz.com,232651323,188.92.44.105,52130,45.74.22.42,8,True,True,True,True,True,False
+Russia,https://online.bnovo.ru,232651330,195.209.82.191,34879,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://t.me,232651336,149.154.167.99,62041,45.74.22.42,9,True,True,True,True,True,False
+Russia,https://megamarket.ru,232651353,91.206.127.39,201706,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.google.com,232651357,142.251.151.119,15169,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://v1.ru,232651368,195.19.220.27,44310,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://etp.armtek.ru,232651381,89.104.127.5,50340,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://my.mos.ru,232651394,172.30.0.1,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://www.aeroflot.ru,232651408,172.30.0.1,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://gdz.ru,232651424,185.191.197.183,42244,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://wwv.zvuch.com,232651429,37.143.12.23,210079,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://sitepokupok.ru,232651444,,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://game-walk.ru,232651540,176.123.168.209,29182,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://science.mail.ru,232651554,89.221.236.45,47764,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://ru.busti.me,232651562,31.184.218.128,49505,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://tiwar.ru,232651568,95.143.186.121,49505,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://digiseller.me,232651587,95.129.233.247,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://win.kinokordon.link,232651598,176.123.9.210,200019,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://candidate.spectr-pdd.ru,232651610,88.214.238.13,12695,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://soccerlife.ru,232651631,94.26.226.49,49505,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://sport24.ru,232651641,178.248.238.127,51115,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.sb.by,232651651,,,45.74.22.42,10,False,False,True,False,False,False
+Russia,https://www.atomic-energy.ru,232651726,77.223.121.36,50340,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://ku66.ru,232651728,213.189.223.218,44128,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://itorrents-igruha.org,232651733,186.2.165.106,59692,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://kad.arbitr.ru,232651737,185.129.103.123,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://kupikod.com,232651746,95.129.233.24,57724,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.xnxx.com,232651752,152.233.100.11,60068,45.74.22.42,8,True,True,True,True,True,False
+Russia,https://x.fap-guru.site,232651757,104.21.11.132,13335,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://gemini.google.com,232651763,142.251.157.2,15169,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://n.poebon.pro,232651772,185.204.53.7,59729,45.74.22.42,9,True,True,True,True,True,False
+Russia,https://vfokuse.mail.ru,232651788,95.163.61.53,47764,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://prostoporno.icu,232651795,109.232.231.102,49453,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://byrutgame.org,232651801,185.200.198.230,50132,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://download.max.ru,232651807,155.212.204.5,47764,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://www.babyblog.ru,232651819,178.248.236.40,51115,45.74.22.42,10,True,True,True,True,True,False
+Russia,https://1000.menu,232651823,157.90.235.144,24940,45.74.22.42,10,True,True,True,True,True,False
+Saudi Arabia,https://auth.platorelay.com,232651855,172.67.159.107,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://sa.oudelite.com,232651861,162.159.143.27,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://consumer.huawei.com,232651894,188.116.242.110,51375,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.g2a.com,232651908,23.206.97.36,16625,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://watch360sa.com,232651916,18.172.213.20,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.airindiaexpress.com,232651922,23.206.197.186,20940,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://letsporn.com,232651929,104.26.0.172,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.alarabiya.net,232651933,104.18.33.107,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://discord.com,232651940,162.159.136.232,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://unitedpharmacy.sa,232651945,104.26.2.182,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://tukrd.com,232651955,188.114.96.6,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://sa.wingie.com,232651960,104.18.18.190,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://southfreak.baby,232651964,172.67.147.163,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://ey43.com,232651969,104.18.42.140,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.booking.com,232651972,18.172.226.8,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.amazon.sa,232651982,18.172.219.49,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.riyadbank.com,232651983,,,45.150.5.54,10,False,False,True,False,False,False
+Saudi Arabia,https://sa2.smacc.com,232652109,20.54.249.39,8075,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.speedtest.net,232652138,104.17.148.22,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://xhweb.life,232652147,45.144.150.223,39572,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://ukdevilz.com,232652153,185.149.135.5,13335,45.150.5.54,5,True,True,True,True,True,False
+Saudi Arabia,https://fitnur.com,232652161,188.114.96.6,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.xxxindianstories.com,232652166,172.67.75.14,13335,45.150.5.54,4,True,True,True,True,True,False
+Saudi Arabia,https://www.txnhh.com,232652170,104.18.38.234,13335,45.150.5.54,6,True,True,True,True,True,False
+Saudi Arabia,https://play.google.com,232652177,142.251.157.7,15169,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.fut.gg,232652182,104.18.5.135,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://search.yahoo.com,232652191,63.32.180.52,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://promo.fuzeforge-sa.com,232652197,18.172.213.53,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.xxxhindi.to,232652203,172.67.74.28,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://checkout.payermax.com,232652205,18.172.226.86,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://ara.xhopen.com,232652208,185.207.236.242,39572,45.150.5.54,3,True,True,True,True,True,False
+Saudi Arabia,https://www.fanmtl.com,232652211,188.114.97.6,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://itch.io,232652213,104.26.9.198,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.sexnyk.com,232652214,188.114.96.6,13335,45.150.5.54,4,True,True,True,True,True,False
+Saudi Arabia,https://www.yanbuweather.com,232652222,104.21.54.157,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://ajeer.qiwa.sa,232652234,,,45.150.5.54,10,False,False,True,False,False,False
+Saudi Arabia,https://x.com,232652453,172.66.0.227,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://vegamovies.vodka,232652521,104.21.85.245,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://mail.google.com,232652531,142.250.181.101,15169,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://duckduckgo.com,232652542,20.204.244.192,8075,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://p.yellowqt.com,232652550,162.159.140.98,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://onlinemrp.dgip.gov.pk,232652572,2.19.193.208,20940,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.trip.com,232652595,104.116.245.66,20940,45.150.5.54,8,True,True,True,True,True,False
+Saudi Arabia,https://www.cricbuzz.com,232652608,92.123.157.35,16625,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.argaam.com,232652625,54.77.228.136,16509,45.150.5.54,9,True,True,True,True,True,False
+Saudi Arabia,https://timesofindia.indiatimes.com,232652632,104.116.245.64,20940,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://sport.al-marsd.com,232652642,104.26.9.123,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.elbalad.news,232652648,104.26.14.191,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://xhaccess.com,232652653,172.67.185.197,13335,45.150.5.54,4,True,True,True,True,True,False
+Saudi Arabia,https://sakani.sa,232652671,104.18.28.77,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.naqelexpress.com,232652721,34.166.30.157,396982,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.egyptair.com,232652738,172.66.151.186,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://xhweb.live,232652759,45.144.150.224,39572,45.150.5.54,6,True,True,True,True,True,False
+Saudi Arabia,https://www.cobone.com,232653644,104.16.225.239,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://moen.bog.gov.sa,232653657,,,45.150.5.54,10,False,False,True,False,False,False
+Saudi Arabia,https://scratch.mit.edu,232653930,151.101.2.133,54113,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://xhmedia.blog,232653937,45.144.150.225,39572,45.150.5.54,5,True,True,True,True,True,False
+Saudi Arabia,https://webook.com,232653944,104.18.11.235,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://larozza.sbs,232653954,104.21.7.245,13335,45.150.5.54,4,True,True,True,True,True,False
+Saudi Arabia,https://www.crazygames.com,232654009,104.17.123.62,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://beastiality.tv,232654018,188.114.97.6,13335,45.150.5.54,4,True,True,True,True,True,False
+Saudi Arabia,https://checkout.tamara.co,232654027,18.172.226.21,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.abozeb.com,232654034,188.114.96.6,13335,45.150.5.54,4,True,True,True,True,True,False
+Saudi Arabia,https://www.ostora.tv,232654038,104.21.5.193,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://stripchat.com,232654044,104.17.118.12,13335,45.150.5.54,6,True,True,True,True,True,False
+Saudi Arabia,https://portal.ca.gov.sa,232654060,195.170.180.27,49474,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://mastiraja.com,232654079,172.67.74.152,13335,45.150.5.54,4,True,True,True,True,True,False
+Saudi Arabia,https://www.midasbuy.com,232654087,43.174.250.222,139341,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://twittervideodownloader.com,232654099,172.67.214.157,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://kunmanga.com,232654109,188.114.96.6,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://s10.x-tatar.com,232654113,172.66.40.79,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://sa.opensooq.com,232654114,52.209.206.87,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://auth.qiwa.sa,232654119,,,45.150.5.54,10,False,False,True,False,False,False
+Saudi Arabia,https://sidalih.com,232655427,23.227.38.65,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://aawsat.com,232655428,104.18.25.83,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://rega.gov.sa,232655431,66.9.139.229,209342,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://waie.aldrees.com,232655434,146.19.71.5,29684,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://porn-sex-site.com,232655436,188.114.97.6,13335,45.150.5.54,5,True,True,True,True,True,False
+Saudi Arabia,https://www.travelandtourworld.com,232655439,172.66.40.169,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://255md.com,232655441,172.64.145.116,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://fra.xhamster.com,232655442,104.16.3.81,13335,45.150.5.54,6,True,True,True,True,True,False
+Saudi Arabia,https://www.bilibili.tv,232655443,2.20.134.8,20940,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://m.youm7.com,232655448,104.18.12.212,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://sau.bidiotv.com,232655451,104.21.12.189,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.flydubai.com,232655454,92.122.1.189,16625,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://s4.x-tatar.com,232655458,172.66.40.79,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.sab.com,232655463,193.27.7.12,57900,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://liftgloksa.com,232655467,162.159.143.27,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.aljazeera.com,232655469,2.20.113.150,6762,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.skyscanner.com.sa,232655473,18.172.226.3,16509,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://sfc.org.sa,232655477,66.9.136.79,209342,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://xhnet.blog,232655482,45.144.150.237,39572,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://poki.com,232655486,104.18.143.9,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://sshr.moe.gov.sa,232655490,,,45.150.5.54,10,False,False,True,False,False,False
+Saudi Arabia,https://my.gov.sa,232655528,104.18.100.228,13335,45.150.5.54,10,True,True,True,True,True,False
+Saudi Arabia,https://www.faselplus.ac,232655533,172.67.74.2,13335,45.150.5.54,10,True,True,True,True,True,False
+Thailand,https://www.booking.com,232655545,13.35.36.53,16509,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://www.69shuba.com,232655546,104.26.6.157,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.samusar.com,232655554,172.67.182.143,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://ww.avsubthai.men,232655559,104.21.0.182,13335,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://hentaith.com,232655568,104.21.23.17,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://eservice.dlt.go.th,232655573,58.64.41.151,45458,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.vv7733.com,232655581,104.21.45.44,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://goldenauto.apocket.link,232655585,103.3.61.156,63949,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://sellercenter.lazada.co.th,232655599,47.246.167.29,45102,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://www.thb68.vip,232655611,104.21.67.137,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://hdporncomics.com,232655622,104.26.10.60,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://galaxyauto.walletme.net,232655630,172.104.50.135,63949,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://anime-hdzero.com,232655641,104.21.71.127,13335,186.247.190.85,7,True,True,True,True,True,False
+Thailand,https://bplay888.win,232655653,172.67.189.51,13335,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://thai.bqsex.com,232655661,45.88.104.85,204601,186.247.190.85,8,True,True,True,True,True,False
+Thailand,https://aios.soinluck.com,232655677,158.178.236.126,31898,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://7mlaos.com,232655692,104.26.11.237,13335,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://www.up-manga.com,232655710,172.67.73.185,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://thebullyproject.com,232655726,104.21.14.203,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://course.mytcas.com,232655742,199.36.158.100,54113,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.soichat.com,232655752,104.26.5.223,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://aki-h.com,232655769,104.26.5.76,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://avjb.com,232655792,104.21.29.87,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.siamphone.com,232655799,203.146.253.19,9891,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://krungthai.com,232655810,45.60.65.1,19551,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://esvh.sso.go.th,232655830,103.55.59.29,63972,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://kbiz.kasikornbank.com,232655852,203.146.224.126,7630,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.rvp-eclaim.com,232655879,147.50.234.64,9891,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://ratchada.ac.th,232655926,172.67.152.133,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://ey43.com,232655987,104.18.42.140,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://avjapanhdx.com,232656049,104.21.9.89,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://pigslot.fun,232656119,128.1.35.170,21859,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://www.check4d.org,232656197,172.67.183.89,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://avminox.com,232656282,172.67.218.177,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://play.sky1x.com,232656352,172.66.147.171,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://connect.egov.go.th,232656402,3.171.198.5,16509,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://winbers.vip,232657943,172.67.211.205,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://play.2umdjcuk.com,232657950,104.20.16.133,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://unemploy.doe.go.th,232657959,164.115.40.36,9835,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://ttkm-789bet.pages.dev,232657970,172.66.44.150,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.789duangdee789.com,232657975,172.236.141.125,63949,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.pinterest.com,232657999,23.75.212.194,16625,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://hitzmobi.com,232658006,100.60.22.189,14618,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://168-mrt.com,232658015,172.236.131.69,63949,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.truemoney.com,232658026,162.159.153.253,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://spicesofkerala.com,232658031,162.4.84.239,154653,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://romsfun.com,232658041,172.67.74.251,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://ltax.dla.go.th,232658051,203.154.177.2,4618,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://meechok168.ai,232658053,172.237.71.68,63949,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.youporn.com,232658055,66.254.114.79,29789,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://www.boyfriendtv.com,232658056,172.66.149.175,13335,186.247.190.85,8,True,True,True,True,True,False
+Thailand,https://ws2.linknetworkplus.com,232658063,13.249.231.48,16509,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.porngangg.com,232658065,172.67.75.45,13335,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://789duangdee789.com,232658067,172.236.141.125,63949,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://bizibanking.bangkokbank.com,232658069,23.44.138.181,20940,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.pptvhd36.com,232658070,103.253.132.251,59238,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://3mbet.asia,232658071,172.237.84.83,63949,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://news.ch7.com,232658115,65.9.168.106,16509,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://avpungxx.com,232658170,104.21.73.214,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://pcs.geoclock.net,232658229,47.130.174.101,16509,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.ufa191p.com,232658293,104.21.47.33,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://doujinmoon.com,232658346,104.21.31.116,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://video4.xxxpostpic.org,232658400,104.26.8.102,13335,186.247.190.85,7,True,True,True,True,True,False
+Thailand,https://topping.truemoney.com,232658419,162.159.152.11,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://saraban.egov.go.th,232658421,104.18.10.192,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.gt66a.com,232658423,104.21.72.47,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://88okpay.shop,232658426,104.26.6.42,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.vietnam.vn,232658433,172.66.167.152,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://obec.eef.or.th,232658442,104.248.98.142,14061,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://elearning.set.or.th,232658446,45.60.48.141,19551,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://package.true.th,232658448,3.173.30.97,16509,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://thaiflirting.com,232658454,198.18.8.70,,186.247.190.85,10,False,False,True,False,False,False
+Thailand,https://candy888.info,232658459,172.67.223.161,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.niceoppai.net,232658461,104.26.7.62,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.anime-seven.com,232658466,104.26.4.148,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://manhwa-raw.com,232658473,104.21.64.204,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://redhandstube.com,232658483,104.21.53.110,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://writer.dek-d.com,232658489,94.74.116.230,136907,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.bbc.com,232658498,140.248.128.81,54113,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.fanmtl.com,232658506,104.21.79.26,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://1112hde.com,232658515,172.67.158.78,13335,186.247.190.85,8,True,True,True,True,True,False
+Thailand,https://linkvertise.com,232658533,104.18.1.75,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://crn77.com,232658543,104.18.42.140,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.xm66984563215694.cc,232658562,172.67.167.178,13335,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://play.d1mquqjm.com,232658574,172.66.148.195,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://clip.18-xx.com,232658592,104.21.43.88,13335,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://admin289.tech,232658603,104.21.76.86,13335,186.247.190.85,8,True,True,True,True,True,False
+Thailand,https://preyulgang.hkxingyou.com,232658616,163.181.81.40,24429,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.siamzone.com,232658627,119.59.97.138,56067,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://manga18.club,232658642,104.21.3.182,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.xo78945454426.vip,232658656,43.174.196.83,139341,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.series-days.com,232658664,172.67.211.129,13335,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://flixmono.com,232658678,172.67.193.171,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://docs.google.com,232658692,74.125.130.102,15169,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://homepage.vivo.com,232658704,23.58.144.10,20940,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://play.o6habmqr.com,232658717,172.66.172.29,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://en.wikipedia.org,232658726,103.102.166.224,14907,186.247.190.85,9,True,True,True,True,True,False
+Thailand,https://ok-doujinx.com,232658731,104.26.3.27,13335,186.247.190.85,10,True,True,True,True,True,False
+Thailand,https://www.javlibrary.com,232658960,104.21.8.210,13335,186.247.190.85,7,True,True,True,True,True,False
+Thailand,https://www.promise.co.th,232658969,54.255.153.3,16509,186.247.190.85,10,True,True,True,True,True,False
+Turkey,https://kick.com,232658992,172.64.235.133,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://ders.egitimhane.com,232658996,172.67.70.229,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://ulasim.sivas.bel.tr,232658998,37.148.208.5,34619,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.avon.com.tr,232659028,23.58.223.67,20940,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://myaccount.google.com,232659033,142.251.127.84,15169,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://crn77.com,232659038,104.18.42.140,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.sarmasdolas.me,232659041,172.67.68.60,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.pornhub.com,232659047,66.254.114.41,29789,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://ebranch.suratkargo.com.tr,232659050,104.18.25.222,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://7dak26cr.xyz,232659056,51.178.128.119,16276,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.medyayenigun.net,232659061,104.21.62.122,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.kazan-kazan.com,232659067,104.26.15.167,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.slazenger.com.tr,232659074,116.202.124.4,24940,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.duhuliye.com,232659079,104.21.41.146,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.paytr.com,232659083,104.18.16.24,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.flo.com.tr,232659088,35.244.158.58,396982,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.evrensel.net,232659096,104.21.41.122,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://summertoons.com,232659099,104.21.94.122,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.doktortakvimi.com,232659102,18.165.72.108,16509,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://esube.iskur.gov.tr,232659104,212.174.173.81,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://drive.google.com,232659112,173.194.205.100,15169,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.ensonhaber.com,232659116,172.66.153.225,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://yorum.altin.in,232659120,104.21.45.251,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.sefamerve.com,232659124,2.20.135.152,20940,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.nike.com,232659126,184.26.128.102,16625,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.tff.org,232659130,143.244.58.102,60068,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://halkarz.com,232659133,172.67.191.117,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.olay.com.tr,232659135,104.26.13.183,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.amazon.com.tr,232659136,18.165.63.239,16509,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.selcuksportshd.is,232659137,104.21.58.199,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.karaca.com,232659139,104.26.2.173,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://1000kitap.com,232659140,172.67.73.146,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.diziyou.one,232659142,104.21.54.232,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.renault.com.tr,232659144,18.165.72.88,16509,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.twitch.tv,232659145,146.75.2.214,54113,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://7dak26yr.xyz,232659146,51.178.128.119,16276,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.monsternotebook.com.tr,232660354,172.67.68.118,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.startv.com.tr,232660389,104.20.33.233,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.tkkoop.com.tr,232660421,212.174.196.73,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.altinkaynak.com,232660440,172.67.163.154,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.fenerbahce.org,232660459,172.66.165.103,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://7dak.com,232660483,172.66.167.68,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.ikea.com.tr,232660511,213.14.118.171,34984,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.tgrthaber.com,232660538,38.60.239.228,63139,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.korendy.com.tr,232660568,23.227.38.74,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://dizipal2038.com,232660605,172.67.139.227,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://agiris.luca.com.tr,232660629,85.111.5.50,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.dogtas.com,232660656,104.21.43.31,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://tr.pinterest.com,232660658,184.26.129.28,16625,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.a101.com.tr,232660661,104.18.1.70,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://rule34.xxx,232660685,172.66.156.23,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.teknosa.com,232660693,104.18.16.42,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://drdentes.com,232660717,104.26.3.87,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://ogn.saglik.gov.tr,232660737,198.18.8.70,,187.40.231.221,8,False,False,True,False,False,False
+Turkey,https://kuran.diyanet.gov.tr,232660762,88.255.37.90,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://personeltemin.msb.gov.tr,232660794,212.174.80.217,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.dhlecommerce.com.tr,232660820,198.141.7.218,2571,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://uye.memurlar.net,232660848,172.67.130.149,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.hangikredi.com,232660871,104.18.5.211,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://ogmmateryal.eba.gov.tr,232660905,85.111.38.23,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://ekip.saglik.gov.tr,232660944,198.18.8.70,,187.40.231.221,8,False,False,True,False,False,False
+Turkey,https://s1-tr.ogame.gameforge.com,232660976,79.110.90.108,47195,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://jtdms.saglik.gov.tr,232661001,212.175.169.106,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.kitapsec.com,232661025,46.229.250.58,209604,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://tr.tradingview.com,232661052,18.165.72.4,16509,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://kontrolsen.de,232661073,92.45.66.180,51575,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.mynet.com,232661080,212.102.38.109,60068,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://405kk.com,232661093,139.45.197.248,9002,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.rani.com.tr,232661114,23.227.38.74,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.amazon.de,232661144,18.244.77.126,16509,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.lescon.com.tr,232661170,172.67.222.71,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://0.torrentoyunindir.com,232661225,172.67.182.232,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.tozlu.com,232661244,172.67.129.68,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://7dak26fk.xyz,232661263,51.178.128.119,16276,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://kurul.diyanet.gov.tr,232661284,88.255.37.145,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.tudors.com,232661307,104.18.208.120,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://character.ai,232661341,104.18.223.226,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://web.splus.ir,232661390,185.60.137.26,21341,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://de.pornhub.org,232661408,66.254.114.41,29789,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.ebay.com,232661426,23.58.223.40,20940,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://aternos.org,232661430,104.20.47.30,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://supercell.com,232661442,18.244.87.34,16509,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.samsung.com,232661447,184.26.128.62,16625,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.iskur.gov.tr,232661452,212.174.173.70,9121,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://rkv1.com,232661455,139.45.197.115,9002,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://turkuaz.dohas.com.tr,232661461,185.60.225.4,201160,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.evvelcevap.com,232661464,104.21.84.151,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.saatvesaat.com.tr,232661471,104.26.3.20,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.google.com,232661475,142.251.154.119,15169,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://eportal.mikrogrup.com,232661479,104.18.9.192,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://fdating.com,232661486,2.58.64.52,44051,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://qr.ogretmenevde.com,232661489,104.21.41.13,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.e-icisleri.gov.tr,232661496,2.58.140.50,209171,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.bilezikci.com,232661522,104.19.157.83,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.ntvspor.net,232661529,172.66.144.59,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://www.kitantik.com,232661534,104.21.2.236,13335,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://merchant.hepsiburada.com,232661542,23.58.223.42,20940,187.40.231.221,8,True,True,True,True,True,False
+Turkey,https://biz.gsb.gov.tr,232661544,95.0.217.190,9121,187.40.231.221,8,True,True,True,True,True,False
+United Arab Emirates,https://kompoz2.com,232661583,188.114.96.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.netflix.com,232661591,192.0.0.69,,217.138.162.44,6,False,False,True,False,False,False
+United Arab Emirates,https://nsecure.nnhs.ae,232661597,45.83.96.51,25465,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://movies4u.direct,232661605,188.114.96.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://dubaiairports.ae,232661613,104.16.212.134,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://1ato.com,232661618,172.67.149.14,13335,217.138.162.44,5,True,True,True,True,True,False
+United Arab Emirates,https://www.alibaba.com,232661630,23.193.110.69,16625,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://consumer.huawei.com,232661640,149.104.103.36,63139,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,http://en.bysex.click,232661642,94.23.123.139,16276,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.filgoal.com,232661644,172.66.134.250,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://hil.xhamster.com,232661646,104.16.3.81,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://watches.ae,232661647,23.227.38.65,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://kkstories.com,232661650,188.114.97.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://xnxx.health,232661651,172.66.149.49,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.eclaimlink.ae,232661653,74.162.164.133,8075,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.arabx.cam,232661655,104.26.9.96,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.panhomestores.com,232661662,172.67.71.229,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://wise.com,232661669,104.18.39.116,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://promo.veedz-uae.com,232661673,143.204.106.36,16509,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://partner.trendyol.com,232661677,104.16.151.136,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://vendorcentral.amazon.me,232661681,18.64.141.2,16509,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.iloe.ae,232661683,188.114.96.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://watchomovies.delivery,232661686,104.21.90.7,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://photos.google.com,232661692,142.250.184.110,15169,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://xxxbold.com,232661696,104.21.35.23,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.egyptair.com,232661716,172.66.151.186,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://sdpauth.sabis.net,232661773,51.104.146.184,8075,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.5movierulz.claims,232661814,188.114.97.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://receipts.mohre.gov.ae,232661841,185.54.16.246,202024,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.paypal.com,232661855,199.232.81.21,54113,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://webstory.starzplay.com,232661878,143.204.106.19,16509,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://kuttymovies1.fit,232661897,188.114.96.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.desertcart.ae,232661907,104.26.11.226,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://zoom.us,232661933,170.114.52.2,209242,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.bbc.com,232661944,199.232.80.81,54113,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.djerycom.ug,232661968,104.21.45.134,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.dubaidet.gov.ae,232661988,23.216.151.168,20940,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://x.ijavhd.com,232662006,104.20.32.95,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.bankfab.com,232662824,81.16.132.147,200284,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://hi.xhamster1.desi,232662879,104.21.90.167,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.kidsa-z.com,232662975,172.64.153.119,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.zee5.com,232663122,23.216.151.169,20940,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://app.invest.dubai.ae,232663181,23.216.151.187,20940,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://myxh.today,232663239,45.144.150.210,39572,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://outlook.office365.com,232663361,40.99.60.2,8075,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://quran.com,232663434,104.26.10.250,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.amazon.ae,232663478,18.64.146.13,16509,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://steamcommunity.com,232663514,2.18.98.156,16625,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://portal.achieve3000.com,232663548,104.18.31.63,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://teamstoday.com,232663600,172.67.174.68,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://m.24xxxx.win,232663641,104.26.7.86,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://kisskh.do,232663670,172.67.170.119,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.sexvid.xxx,232663699,213.174.152.197,39572,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://aagmaal.party,232663735,188.114.96.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.adjd.gov.ae,232663758,5.194.253.43,201678,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://letsporn.com,232663771,104.26.0.172,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.bing.com,232663790,23.216.151.178,20940,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://405kk.com,232663996,139.45.197.248,9002,217.138.162.44,5,True,True,True,True,True,False
+United Arab Emirates,https://scratch.mit.edu,232664050,151.101.2.133,54113,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://outlook.office.com,232664089,40.99.60.2,8075,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://rajwap.biz,232664132,188.114.96.6,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://retail.sbi.bank.in,232664190,103.209.97.214,45644,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://sa.investing.com,232664210,104.18.32.151,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://t.me,232664222,149.154.167.99,62041,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://contentystream.com,232664227,185.62.58.144,62370,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://faphouse2.com,232664242,104.21.59.243,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://ara.xhamster.desi,232664259,172.67.202.84,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.watchmovierulz.pink,232664275,172.67.163.246,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://masa49.com,232664283,172.67.177.35,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://myflixer.my,232664288,172.67.173.240,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.espncricinfo.com,232664296,23.216.151.162,20940,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.espn.com,232664305,3.161.104.48,16509,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.rit.edu,232664313,129.21.1.40,4385,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://nl.xhamster.com,232664326,104.16.3.81,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://ar.wikipedia.org,232664338,185.15.58.224,14907,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://xnxx.com.se,232664349,172.67.210.85,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://tukrd.com,232664365,188.114.97.6,13335,217.138.162.44,5,True,True,True,True,True,False
+United Arab Emirates,https://www.cnbc.com,232664384,23.47.112.141,16625,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://snaptik.app,232664392,104.18.23.79,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://s.viifwjox.com,232664403,104.21.54.103,13335,217.138.162.44,5,True,True,True,True,True,False
+United Arab Emirates,https://sports.ndtv.com,232664413,92.122.4.199,16625,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://yesporn.vip,232664428,172.67.132.56,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.flashscore.mobi,232664437,172.66.136.22,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,http://heart4me.com,232664445,216.157.108.162,13768,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://goldprice.org,232664453,143.204.106.23,16509,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://mycourses.rit.edu,232664465,100.50.24.89,14618,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://de.pornhub.org,232664477,66.254.114.41,29789,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://grihalakshmi.mathrubhumi.com,232664487,143.204.106.5,16509,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.sex6x.com,232664498,104.26.7.175,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://nl.pornhub.com,232664508,66.254.114.41,29789,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://es.adpolice.gov.ae,232664518,213.42.190.90,5384,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://digital.etihad.com,232664524,23.47.112.188,16625,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.travelandtourworld.com,232664529,172.66.40.169,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://mallumv.life,232664562,104.21.17.109,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://seraj-uae.com,232664619,104.21.13.53,13335,217.138.162.44,6,True,True,True,True,True,False
+United Arab Emirates,https://www.cricbuzz.com,232664635,23.47.112.115,16625,217.138.162.44,6,True,True,True,True,True,False
+Uzbekistan,https://site.yummyani.me,232664670,172.67.145.8,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://drive.google.com,232664675,142.251.13.100,15169,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://student.samdu.uz,232664678,84.54.115.201,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://lipetsknews.ru,232664687,185.175.45.70,50340,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.hommlife.uz,232664694,188.114.97.3,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://mover.uz,232664710,81.95.225.213,12365,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://m.rusdate.net,232664716,52.30.242.23,16509,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://fast.com,232664721,118.214.142.239,16625,187.15.124.17,6,True,True,True,True,True,False
+Uzbekistan,https://my.gov.uz,232664730,93.188.84.248,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://aniq.uz,232664742,45.135.92.186,12555,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://auth.ihma.uz,232664753,87.192.244.244,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://uz.yasexy.pro,232664759,178.32.56.95,16276,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://5tashabbus.uz,232664763,87.192.236.106,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://edo.ijro.uz,232664768,195.158.30.108,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://nya2.com,232664771,104.18.42.140,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://kinokun.net,232664777,172.67.154.17,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://hemis.sammu.uz,232664789,213.230.124.180,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://business.google.com,232664796,142.251.110.101,15169,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://rule34.xxx,232664813,172.66.156.23,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://mail.google.com,232664820,142.251.20.19,15169,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://ebanking.hamkorbank.uz,232664832,89.236.213.102,34718,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://my.konami.net,232664840,23.212.254.96,20940,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,http://fc.ucell.uz,232664853,94.154.128.26,43647,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,http://uzmovi.net,232664855,104.26.8.62,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.microsoft.com,232664862,23.212.108.47,16625,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://hemis.uzfi.uz,232664867,213.230.97.98,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.championat.ru,232664868,81.19.86.1,24638,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://student.buxdpi.uz,232664874,213.230.120.138,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,http://hd.josex1.name,232664880,94.23.173.115,16276,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://muzofond.fm,232664881,185.191.196.20,42244,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://hemis.buxdpi.uz,232664885,213.230.120.138,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://kinovaqt.com,232664891,104.21.57.40,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://stat.uz,232664894,185.74.7.250,202660,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://es.erome.com,232664903,138.199.36.10,60068,187.15.124.17,0,False,False,False,False,False,True
+Uzbekistan,https://kundalik.com.kirish.vhod-cabinet.online,232664908,90.156.253.67,205516,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://uz.kursiv.media,232664914,5.252.32.223,59796,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://googll.store,232664919,188.114.96.3,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://aliexpress.ru,232664925,47.246.133.143,45102,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://e-learning.istc.uz,232664930,195.158.30.246,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://cabinetpm2.gov.uz,232664938,91.212.89.181,48979,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.apple.com,232664943,23.192.115.27,16625,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://codeforces.com,232664949,104.26.7.164,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://repost.uz,232667114,92.223.84.84,199524,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://engnovate.com,232667147,192.0.78.166,2635,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://hemis.ndki.uz,232667181,195.158.3.34,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.unian.net,232667216,172.66.167.35,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://osago.gross.uz,232667246,188.114.96.3,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://uztelecom.uz,232667284,185.74.5.99,202660,187.15.124.17,6,True,True,True,True,True,False
+Uzbekistan,https://www.ivi.ru,232667322,80.67.43.65,57629,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.facebook.com,232667351,157.240.0.35,32934,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://one.google.com,232667376,142.251.110.113,15169,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://hentai20.io,232667398,104.26.9.138,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://m.my.mail.ru,232667440,89.221.236.44,47764,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://namozvaqti.uz,232667475,172.67.179.202,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://uzporna.site,232667496,172.67.201.19,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://kontrakt.edu.uz,232667501,89.249.63.148,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://telegram.org,232667522,149.154.167.99,62041,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://student.tdtuof.uz,232667529,213.230.96.184,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://mir-chitki.ru,232667561,195.161.62.201,8342,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://student.kokandsu.uz,232667608,195.158.3.34,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://hdsexq.vip,232667640,178.33.216.80,16276,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://sisu.xboxlive.com,232667665,23.192.114.8,16625,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://mangalab.uz,232667689,104.21.10.242,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://openai.com,232667695,104.18.33.45,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://sor-soch.com,232667702,65.21.73.122,24940,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,http://bysexnew.name,232667710,94.23.123.139,16276,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://m.vk.com,232667719,87.240.132.78,47541,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://obhavo.uz,232667729,116.203.146.85,24940,187.15.124.17,6,True,True,True,True,True,False
+Uzbekistan,https://buxgalter.uz,232667745,83.69.139.158,31492,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://imhentai.xxx,232667757,172.67.73.234,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://lov.24videos.space,232667824,5.135.228.100,16276,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://eticket.railway.uz,232667831,109.207.255.234,197661,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://m.rusoska.info,232667836,172.67.209.187,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://tronpick.io,232667842,172.67.136.216,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://ge.xhwebsite.com,232667848,185.207.236.182,39572,187.15.124.17,1,True,True,True,True,True,False
+Uzbekistan,https://www.ob-havo.com,232667851,188.114.97.3,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://islom.uz,232667857,188.114.97.3,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://tv.anwap.today,232667869,185.204.52.9,207728,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://onlybets1.top,232667874,185.152.64.17,60068,187.15.124.17,0,False,False,False,False,False,True
+Uzbekistan,https://www.chess.com,232667881,104.18.139.67,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://cgr.qoldau.kz,232667887,5.104.236.135,9198,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://vidmos.org,232667896,141.105.64.58,50867,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.film.ru,232667915,82.202.230.56,50340,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://tv.mail.ru,232667922,185.180.201.202,47764,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://tengrinews.kz,232667928,89.218.2.187,9198,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://sex-studentki.live,232667931,104.21.17.184,13335,187.15.124.17,1,True,True,True,True,True,False
+Uzbekistan,https://iabox.uz,232667938,5.45.112.184,198068,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.researchgate.net,232667943,172.64.146.247,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://sites.google.com,232667948,142.251.20.102,15169,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://student.tdau.uz,232667952,213.230.107.9,8193,187.15.124.17,6,True,True,True,True,True,False
+Uzbekistan,https://mahalla.ijro.uz,232667955,87.192.233.226,8193,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://apkpure.com,232667957,104.20.37.173,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://openshop.uz,232667958,167.172.182.69,14061,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.russianfood.com,232667960,45.157.162.37,50340,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://w.4ertik.cam,232667961,192.142.45.182,214036,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://e-auksion.uz,232667966,104.26.1.224,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://www.hltv.org,232667968,172.64.146.44,13335,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://rusoska.com,232667970,104.21.39.196,13335,187.15.124.17,1,True,True,True,True,True,False
+Uzbekistan,https://honor-h5.zuimeitianqi.com,232667973,98.98.25.31,21859,187.15.124.17,7,True,True,True,True,True,False
+Uzbekistan,https://sex-porno-video.org,232667976,109.206.176.210,50245,187.15.124.17,7,True,True,True,True,True,False
+Venezuela,https://www.tnaflix.com,232667979,64.20.44.162,19318,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://support.google.com,232667984,173.194.210.138,15169,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.autopartes2006.com.ve,232667988,144.126.158.8,40021,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://nya2.com,232667989,172.64.145.116,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://la.spankbang.com,232667990,104.18.96.242,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://ve.empirescort.com,232667991,104.26.6.10,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://router-network.com,232667993,104.18.16.91,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.brayanlucena.com,232667994,2.59.170.20,49981,187.14.228.16,10,True,False,True,True,False,False
+Venezuela,https://finanzasdigital.com,232667995,192.124.249.117,30148,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://infinix.servicewebly.com,232667996,13.224.125.14,16509,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://sexkomix2.com,232667998,172.67.73.48,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://sites.google.com,232667999,142.251.210.78,15169,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://noticiaalminuto.com,232668000,104.26.0.55,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://web.telegram.org,232668001,149.154.167.99,62041,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://sliwn.com,232668002,45.133.44.1,39572,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://siic.saime.gob.ve,232668004,200.11.208.79,8048,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://elcomercio.pe,232668005,104.86.191.136,20940,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://classroom.google.com,232668006,142.251.210.78,15169,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.radios-venezuela.com,232668007,79.137.88.105,16276,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://netunogo.net,232668009,190.153.60.2,11562,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://recargas.zinli.com,232668010,66.22.17.230,25773,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://aula2.unem.edu.ve,232668011,104.21.28.45,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://ar.pinterest.com,232668012,2.20.193.12,16625,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://m.fanfiction.net,232668013,104.18.18.242,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.digitel.com.ve,232668015,198.202.211.1,209242,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.blizzboygames.net,232668016,172.67.211.188,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.bible.com,232668017,146.75.126.108,54113,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://cdn.710k.com,232668019,45.133.44.2,39572,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.cashea.app,232668021,198.202.211.1,209242,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.hola.com,232668022,146.75.125.242,54113,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://airtek.com.ve,232668023,207.246.115.228,20473,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www1.mercantilseguros.com,232668024,104.18.19.219,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.neobux.com,232668026,104.17.31.252,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://archiveofourown.org,232668027,104.20.9.2,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.scoresandodds.com,232668028,184.192.207.200,14618,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://mks98.com,232668030,104.18.42.140,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.saharamotorsuae.com,232668031,192.124.249.112,30148,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.mercantilbanco.com,232668034,104.18.18.157,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://redivaclub.xyz,232668035,104.21.32.143,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://vvideyy.site,232668036,195.250.27.21,211126,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,http://granjamillonaria.com,232668038,23.111.169.48,29802,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.xvv1deos.com,232668353,172.64.155.191,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.igrupos.com,232668358,85.17.244.193,60781,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.xvideos.es,232670552,104.18.43.51,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://sexosintabues30.com,232670553,104.21.7.148,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.flashscore.com,232670554,34.8.77.207,396982,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://secure.globalticket-ve.com,232670555,104.18.39.194,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://trevts.com,232670557,172.67.223.171,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://bingotovar.com,232670558,3.90.215.158,14618,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.notitarde.com.ve,232670559,142.4.216.18,16276,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://pagos.wow.com.ve,232670563,172.66.145.214,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.jornada.com.mx,232670566,172.66.149.147,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.romsgames.net,232670567,172.67.129.105,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://en.wikipedia.org,232670569,208.80.154.224,14907,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.pornogratisdiario.com,232670571,172.67.73.121,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://ve1.provinet.net,232670575,23.2.70.170,16625,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://elbetaso.com,232670577,104.26.11.117,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://ganaconanaybella.com,232670581,103.224.212.217,133618,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://viefaucet.com,232670583,104.26.1.130,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://vireonix.xyz,232670586,172.67.148.233,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://comex.gob.ve,232670594,38.41.27.183,269832,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://delta-executor.com,232670597,104.26.4.55,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://es.eporner.com,232670603,94.75.220.8,60781,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.biblegateway.com,232670606,3.166.181.85,16509,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.linkedin.com,232670611,104.18.41.41,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.serviporno.com,232670614,104.26.12.242,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://chochox.com,232670618,172.67.131.143,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.bancrecer.com.ve,232670630,176.100.164.11,25773,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://tinyconf.in,232670635,2.57.91.91,47583,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://booknet.com,232670641,85.10.224.193,24940,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://lanacionweb.com,232670647,104.21.94.146,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://bdvenlinea.banvenez.com,232670655,66.22.118.14,198949,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://masterbets365.net,232670663,13.249.96.124,16509,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://discord.com,232670669,162.159.137.232,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.cne.gov.co,232670675,54.232.39.98,16509,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.pelotalibretv2.pl,232670683,15.197.162.95,16509,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.sistemaspnp.com,232670691,50.6.228.135,31898,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://elpitazo.net,232670695,172.66.134.156,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://starlink.com,232670707,151.101.65.143,54113,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.bancaribe.com.ve,232670714,18.210.85.19,14618,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://kocmg.com,232670725,172.64.145.116,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.guacharoactivo.com.ve,232670733,172.67.195.24,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://hentaila.tv,232670744,172.67.190.236,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://cnnespanol.cnn.com,232670754,146.75.127.5,54113,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.bdt.com.ve,232670768,186.24.10.228,6306,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://industrialdrivemaintenance.com,232670774,172.67.145.115,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://ngl.link,232670780,104.20.38.92,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://kick.com,232670787,162.159.235.122,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://candidato.ve.computrabajo.com,232670794,32.195.98.173,14618,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://secretariaweb.ucab.edu.ve,232670803,200.2.12.78,7965,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://andreaaular.com,232670810,172.67.205.133,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://unlockffbeta.com,232670819,172.67.69.220,13335,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://amp.xnxx.com,232670865,152.233.100.3,60068,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://www.wngstore.es,232670910,216.150.1.193,16509,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://vol.venezolano.com,232670916,190.120.250.232,264628,187.14.228.16,10,True,True,True,True,True,False
+Venezuela,https://curso.videoscool.net,232670921,157.90.33.73,24940,187.14.228.16,10,True,True,True,True,True,False
+Vietnam,https://f95zone.to,232670951,104.21.66.96,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://vlgaidam.com,232671130,172.67.154.95,13335,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://www.curseforge.com,232671136,104.17.29.3,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://hbet.at,232671139,172.67.223.52,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://pos.pancake.vn,232671147,113.20.119.56,45903,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://vivicomi17.info,232671152,104.21.49.47,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://voh.com.vn,232671171,125.212.213.154,7552,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://xsmn247.me,232671178,172.67.187.132,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.mb66e.ink,232671184,75.2.99.114,16509,187.40.60.15,8,True,True,True,True,True,False
+Vietnam,https://elearning.vlu.edu.vn,232671190,42.96.39.195,45903,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://b7510.com,232671197,139.45.197.115,9002,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.facebook.com,232671201,57.144.64.1,32934,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.tiktok.com,232671206,23.54.155.82,20940,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://fireant.vn,232671212,172.66.155.169,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://rphang.boo,232671218,104.21.70.254,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://solemarbeach.com,232671222,104.21.27.33,13335,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://de.pornhub.org,232671229,66.254.114.41,29789,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://sexhay002.com,232671237,172.67.191.44,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://phimsexvietb.com,232671244,172.67.195.68,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://hbet.mobi,232671247,104.21.62.7,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://truyenggvn.com,232671251,172.67.145.77,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://jtexpress.vn,232671255,14.225.241.204,135905,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.pinterest.com,232671258,23.75.212.194,16625,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.afamily.vn,232671267,14.225.10.16,135905,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://www.studocu.vn,232671269,172.67.176.222,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://gamevui.vn,232671271,104.26.12.184,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.xnxx.com,232671272,152.233.100.15,60068,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://motchillir.sh,232671273,104.21.4.165,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://hhduongpho.com,232671278,172.67.171.228,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://elearning.tdmu.edu.vn,232671283,171.244.33.97,7552,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://bandishare.io,232671285,104.21.16.122,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://fptshop.com.vn,232671286,172.66.154.247,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://elearning.tdtu.edu.vn,232671287,160.250.76.11,24088,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://fconline.garena.vn,232671288,148.222.94.38,135935,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://mcw678.com,232671289,172.67.152.27,13335,187.40.60.15,7,True,True,True,True,True,False
+Vietnam,https://doctruyen3qhubk.com,232671303,172.67.148.130,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://olm.vn,232671305,104.26.6.19,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://tinhngoncoc.com,232671307,112.213.91.61,45544,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://fap.fpt.edu.vn,232671308,172.67.70.32,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.ebay.com,232671309,23.11.200.9,20940,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://vivutruyen2.net,232671310,172.67.172.195,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://ln.hako.vn,232671312,104.21.18.234,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://finance.vietstock.vn,232671314,221.132.38.227,45899,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.hentaivnx.live,232671316,172.67.167.110,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://xoilac365ee.cc,232671317,172.67.152.3,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.childreninachangingclimate.org,232671318,104.21.48.87,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://myreadingmanga.info,232671319,172.66.147.111,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://hkd.vnpt.vn,232673660,14.225.40.125,135905,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://guland.vn,232673661,104.26.8.66,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.lazada.vn,232673665,43.109.128.183,24429,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://vnedu.vn,232673672,14.225.13.17,135905,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.pnj.com.vn,232673676,104.18.31.97,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://batdongsan.com.vn,232673682,172.64.152.79,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.jun88nn5.top,232673691,172.64.147.22,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://xoilaczsozzpt.tv,232673695,172.67.150.161,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://toanmath.com,232673697,172.67.177.162,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://xoilaczxpzz.tv,232673701,104.21.56.13,13335,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://triokitchenbar.co.uk,232673705,172.67.162.70,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://link4m.com,232673708,172.67.184.210,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.vt443.cc,232673710,75.2.36.101,16509,187.40.60.15,8,True,True,True,True,True,False
+Vietnam,https://honghotduong.com,232673712,172.67.152.29,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.23hello88.com,232673715,13.248.255.91,16509,187.40.60.15,8,True,True,True,True,True,False
+Vietnam,https://study4.com,232673716,104.26.9.227,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://remotedesktop.google.com,232673719,142.250.197.110,15169,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://phe69.cc,232673721,104.21.73.237,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.xvideos.com,232673723,89.222.127.4,60068,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://actasp.misa.vn,232673725,103.53.89.105,131426,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://fvpl.fconline.garena.vn,232673727,148.222.94.38,135935,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.79king1.com,232673728,15.197.225.128,16509,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://xoilaczzzpt.tv,232673731,172.67.172.247,13335,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://hpv.vn,232673733,58.186.3.212,18403,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://qlvb.hpnet.vn,232673736,203.162.254.20,45899,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://taiappmienphi.com,232673740,104.21.20.157,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://alonhadat.com.vn,232673743,27.0.12.235,45544,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.mmoo.mobi,232673746,166.117.89.97,16509,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://nhanh.ghn.vn,232673791,35.197.142.68,396982,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://linkvertise.com,232673797,104.18.1.75,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://mail.google.com,232673802,142.250.198.165,15169,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.linkedin.com,232673808,172.64.146.215,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.xemlicham.com,232673814,172.67.223.166,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://foxtruyen2.com,232673822,104.21.45.145,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.zenandfe.com,232673833,172.64.153.31,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://vietnamgrille.com,232673843,172.67.166.60,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://khuyenmai-new88okvip1.pages.dev,232673855,172.66.47.167,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://shopee.vn,232673864,147.136.175.193,138341,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://vitaminkoo.com,232673876,104.21.89.85,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://support.google.com,232673891,142.250.198.206,15169,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://www.iq.com,232673908,23.52.40.19,20940,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://snaptik.vn,232673925,104.21.9.103,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://tiemtruyenchu.com,232673942,104.21.37.87,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://phimjav.blog,232673956,212.92.104.9,43350,187.40.60.15,9,True,True,True,True,True,False
+Vietnam,https://sachmem.net,232673972,139.180.140.229,20473,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.33win.com,232673989,166.117.149.87,16509,187.40.60.15,6,True,True,True,True,True,False
+Vietnam,https://fulllivehot.live,232674007,104.21.37.43,13335,187.40.60.15,10,True,True,True,True,True,False
+Vietnam,https://m.youtube.com,232674017,142.250.197.46,15169,187.40.60.15,10,True,True,True,True,True,False

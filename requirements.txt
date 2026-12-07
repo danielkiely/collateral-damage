@@ -1,0 +1,13 @@
+pandas==2.1.4
+PyYAML==6.0.4
+pyasn==1.6.2
+matplotlib==3.8.4
+numpy==1.26.4
+nodriver==0.46.2
+ImageHash==4.3.2
+pillow==10.4.0
+tqdm==4.67.3
+websockets==17.4
+duckdb==1.3.2
+censys-platform==0.16.4
+pytest==8.4.2

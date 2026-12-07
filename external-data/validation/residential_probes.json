@@ -1,0 +1,1327 @@
+{
+  "Azerbaijan": {
+    "cc": "AZ",
+    "probes": [
+      {
+        "id": 1005948,
+        "asn": 50371,
+        "as_name": "SEANET_IX05 Seabak LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 52135,
+        "asn": 39232,
+        "as_name": "UNINET Uninet LLC",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1005946,
+        "asn": 57675,
+        "as_name": "SEANET Seabak LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1012765,
+        "asn": 39397,
+        "as_name": "AZ-METRONET-AS Metronet LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 53569,
+        "asn": 60258,
+        "as_name": "ENGINET-AS ENGINET LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1012787,
+        "asn": 209360,
+        "as_name": "bulud Bulud Telecom LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1011734,
+        "asn": 15723,
+        "as_name": "AZERONLINE-AS \"AZERONLINE LTD\" JOINT ENTERPRISE",
+        "bgptools_tags": [
+          "Business Broadband",
+          "Home ISP"
+        ],
+        "ipv4_works_tag": false
+      }
+    ]
+  },
+  "Bahrain": {
+    "cc": "BH",
+    "probes": [
+      {
+        "id": 62071,
+        "asn": 5416,
+        "as_name": "BEYON B.S.C.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1015657,
+        "asn": 51375,
+        "as_name": "VIVABH STC BAHRAIN B.S.C CLOSED",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": false
+      },
+      {
+        "id": 65278,
+        "asn": 5416,
+        "as_name": "BEYON B.S.C.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 53495,
+        "asn": 5416,
+        "as_name": "BEYON B.S.C.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1014330,
+        "asn": 5416,
+        "as_name": "BEYON B.S.C.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 54,
+        "asn": 51375,
+        "as_name": "VIVABH STC BAHRAIN B.S.C CLOSED",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": false
+      }
+    ]
+  },
+  "Belarus": {
+    "cc": "BY",
+    "probes": [
+      {
+        "id": 25114,
+        "asn": 50345,
+        "as_name": "optitel Optitel LTD.",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1014237,
+        "asn": 6697,
+        "as_name": "BELPAK-AS Republican Unitary Telecommunication Enterprise Beltelecom",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 19997,
+        "asn": 49711,
+        "as_name": "FLYNET Flynet Ltd",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1000876,
+        "asn": 42772,
+        "as_name": "A1-BY-AS Unitary enterprise A1",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1003302,
+        "asn": 31143,
+        "as_name": "CosmosTV-AS COSMOS TV JLLC",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 11012,
+        "asn": 50929,
+        "as_name": "Advanced-Technology-AS Company with additional Liability \"Advanced Technology\"",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1004679,
+        "asn": 59770,
+        "as_name": "GARANT-AS \"KT MAZ\"LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1000869,
+        "asn": 43232,
+        "as_name": "TELEVID-AS16 \"KT MAZ\"LLC",
+        "bgptools_tags": null,
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1018005,
+        "asn": 25106,
+        "as_name": "MTSBY-AS Mobile TeleSystems JLLC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1003500,
+        "asn": 6697,
+        "as_name": "BELPAK-AS Republican Unitary Telecommunication Enterprise Beltelecom",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "China": {
+    "cc": "CN",
+    "probes": [
+      {
+        "id": 1010363,
+        "asn": 9808,
+        "as_name": "CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Server Hosting",
+          "Business Broadband",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host",
+          "Anycast"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1015338,
+        "asn": 4808,
+        "as_name": "CHINA169-BJ - China Unicom Beijing Province Network",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1012848,
+        "asn": 17622,
+        "as_name": "CNCGROUP-GZ - China Unicom Guangzhou network",
+        "bgptools_tags": [
+          "Home ISP",
+          "Server Hosting",
+          "Mobile Data/Carrier",
+          "Business Broadband"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1003982,
+        "asn": 4134,
+        "as_name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
+        "bgptools_tags": [
+          "Home ISP",
+          "Content Delivery Network",
+          "Server Hosting",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1010357,
+        "asn": 4837,
+        "as_name": "CHINA169-Backbone - CHINA UNICOM China169 Backbone",
+        "bgptools_tags": [
+          "Home ISP",
+          "VPN Host",
+          "Server Hosting",
+          "Business Broadband",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host",
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1006022,
+        "asn": 4812,
+        "as_name": "CHINANET-SH-AP - China Telecom (Group)",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Business Broadband"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1010362,
+        "asn": 56045,
+        "as_name": "CMNET-Jiangxi-AP - China Mobile communications corporation",
+        "bgptools_tags": [
+          "Anycast"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1000462,
+        "asn": 17623,
+        "as_name": "CNCGROUP-SZ - China Unicom Shenzen network",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband",
+          "Server Hosting",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 51162,
+        "asn": 56040,
+        "as_name": "CMNET-GuangDong-AP - China Mobile communications corporation",
+        "bgptools_tags": [
+          "Home ISP",
+          "Server Hosting",
+          "Mobile Data/Carrier",
+          "Business Broadband"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1011169,
+        "asn": 56046,
+        "as_name": "CMNET-Jiangsu-AP - China Mobile communications corporation",
+        "bgptools_tags": [
+          "Home ISP",
+          "Server Hosting",
+          "Business Broadband",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host",
+          "Anycast"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Egypt": {
+    "cc": "EG",
+    "probes": [
+      {
+        "id": 1018231,
+        "asn": 24863,
+        "as_name": "Link Egypt (Link.NET) - Link Egypt (Link.NET)",
+        "bgptools_tags": [
+          "Home ISP",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1017974,
+        "asn": 8452,
+        "as_name": "TE-AS - IDDQD-AS",
+        "bgptools_tags": [
+          "Home ISP",
+          "Server Hosting",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Tranco 10k Host",
+          "Internet Critical Infra",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1018223,
+        "asn": 24863,
+        "as_name": "Link Egypt (Link.NET) - Link Egypt (Link.NET)",
+        "bgptools_tags": [
+          "Home ISP",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 61129,
+        "asn": 8452,
+        "as_name": "TE-AS - IDDQD-AS",
+        "bgptools_tags": [
+          "Home ISP",
+          "Server Hosting",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Tranco 10k Host",
+          "Internet Critical Infra",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Kazakhstan": {
+    "cc": "KZ",
+    "probes": [
+      {
+        "id": 60023,
+        "asn": 41124,
+        "as_name": "BTCOM BTcom Infocommunications Ltd.",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1016910,
+        "asn": 197556,
+        "as_name": "Kar-Tel Kar-Tel LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1001968,
+        "asn": 29355,
+        "as_name": "KCELL-AS Kcell JSC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1015864,
+        "asn": 9198,
+        "as_name": "KAZTELECOM-AS JSC Kazakhtelecom",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 23194,
+        "asn": 56568,
+        "as_name": "XCOMMUNICATION-AS X-COMMUNICATION LLP",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1002067,
+        "asn": 208448,
+        "as_name": "ttk-temirtau TTK LLP",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64215,
+        "asn": 35168,
+        "as_name": "TNS-Plus-Core TNS-Plus LLP",
+        "bgptools_tags": null,
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 65209,
+        "asn": 35104,
+        "as_name": "KTC-AS QMOBILE JSC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1017859,
+        "asn": 41798,
+        "as_name": "TTC-AS JSC Transtelecom",
+        "bgptools_tags": [
+          "Home ISP",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 645,
+        "asn": 25534,
+        "as_name": "INTELSOFT-AS 10G.KZ LLC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Pakistan": {
+    "cc": "PK",
+    "probes": [
+      {
+        "id": 62224,
+        "asn": 38193,
+        "as_name": "TWA-AS-AP - Transworld Associates (Pvt.) Ltd.",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 65892,
+        "asn": 23674,
+        "as_name": "NAYATEL-PK - Nayatel (Pvt) Ltd",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1016143,
+        "asn": 9541,
+        "as_name": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 65281,
+        "asn": 135407,
+        "as_name": "TES-PL-AS-AP - Trans World Enterprise Services (Private) Limited",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1015679,
+        "asn": 136174,
+        "as_name": "TPCPL-AS-AP - The Professional Communications Pvt Ltd",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1001359,
+        "asn": 147302,
+        "as_name": "FBPL-AS-AP - FALCON BROADBAND (PRIVATE) LIMITED",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 60223,
+        "asn": 23674,
+        "as_name": "NAYATEL-PK - Nayatel (Pvt) Ltd",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64078,
+        "asn": 135407,
+        "as_name": "TES-PL-AS-AP - Trans World Enterprise Services (Private) Limited",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1016036,
+        "asn": 9541,
+        "as_name": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1014872,
+        "asn": 9541,
+        "as_name": "CYBERNET-AP - Cyber Internet Services (Pvt) Ltd.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Russia": {
+    "cc": "RU",
+    "probes": [
+      {
+        "id": 13895,
+        "asn": 34533,
+        "as_name": "ESAMARA-AS JSC \"ER-Telecom Holding\"",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 53905,
+        "asn": 12389,
+        "as_name": "ROSTELECOM-AS PJSC Rostelecom",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 11274,
+        "asn": 21127,
+        "as_name": "ZSTTKAS Joint Stock Company TransTeleCom",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 27180,
+        "asn": 25513,
+        "as_name": "ASN-MGTS-USPD PJSC Moscow city telephone network",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 20160,
+        "asn": 35558,
+        "as_name": "IZHNET-AS Izhevsk Network Technologies Ltd",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 28228,
+        "asn": 196797,
+        "as_name": "CityTeleNet Joint Stock Company TransTeleCom",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 11072,
+        "asn": 56330,
+        "as_name": "KURGAN-AS JSC \"ER-Telecom Holding\"",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 20727,
+        "asn": 41668,
+        "as_name": "ERTH-KAZAN-AS JSC \"ER-Telecom Holding\"",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 19195,
+        "asn": 44507,
+        "as_name": "KMTN-AS JSC Kostroma Municipal Telephone Network",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 50020,
+        "asn": 31363,
+        "as_name": "MOSCOW-AS JSC \"ER-Telecom Holding\"",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Saudi Arabia": {
+    "cc": "SA",
+    "probes": [
+      {
+        "id": 1007410,
+        "asn": 35819,
+        "as_name": "Mobily-AS Etihad Etisalat, a joint stock company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Internet Critical Infra",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 65010,
+        "asn": 41176,
+        "as_name": "SaharaNet-AS Sahara Al Jazeera Network Information Technology Company",
+        "bgptools_tags": [
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 55079,
+        "asn": 25019,
+        "as_name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1014574,
+        "asn": 43766,
+        "as_name": "MTC-KSA-AS Mobile Telecommunication Company Saudi Arabia Joint-Stock company",
+        "bgptools_tags": [
+          "Mobile Data/Carrier",
+          "Satellite Internet",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 65334,
+        "asn": 35753,
+        "as_name": "ITC Etihad Salam Telecom CJSC",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 61863,
+        "asn": 25019,
+        "as_name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64363,
+        "asn": 25019,
+        "as_name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 25205,
+        "asn": 25019,
+        "as_name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 62704,
+        "asn": 41176,
+        "as_name": "SaharaNet-AS Sahara Al Jazeera Network Information Technology Company",
+        "bgptools_tags": [
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 60992,
+        "asn": 25019,
+        "as_name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Thailand": {
+    "cc": "TH",
+    "probes": [
+      {
+        "id": 28717,
+        "asn": 45758,
+        "as_name": "TTBP-AS-AP - Triple T Broadband Public Company Limited",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1014722,
+        "asn": 9931,
+        "as_name": "NTPCL-AS-AP - National Telecom Public Company Limited",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 22242,
+        "asn": 133481,
+        "as_name": "AIS-Fibre-AS-AP - AIS Fibre",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 61097,
+        "asn": 24378,
+        "as_name": "ENGTAC-AS-TH-AP - Total Access Communication PLC.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1005596,
+        "asn": 131445,
+        "as_name": "AIS3G-2100-AS-AP - Advance Wireless Network",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1007644,
+        "asn": 9335,
+        "as_name": "NTPCL-AS-AP - National Telecom Public Company Limited",
+        "bgptools_tags": [
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 2811,
+        "asn": 7470,
+        "as_name": "TRUEINTERNET-AS-AP - TRUE INTERNET Co.,Ltd.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1001649,
+        "asn": 138524,
+        "as_name": "TTBP-AS-AP - Triple T Broadband Public Company Limited",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1009865,
+        "asn": 17552,
+        "as_name": "TRUEONLINE-AS-AP - True Online",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 741,
+        "asn": 5617,
+        "as_name": "TPNET Orange Polska Spolka Akcyjna",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host",
+          "Tor services",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Turkey": {
+    "cc": "TR",
+    "probes": [
+      {
+        "id": 20019,
+        "asn": 9121,
+        "as_name": "TTNet Turk Telekomunikasyon Anonim Sirketi",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Tranco 10k Host",
+          "Internet Critical Infra",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1006699,
+        "asn": 12735,
+        "as_name": "ASTurkNet TurkNet Iletisim Hizmetleri A.S.",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1005636,
+        "asn": 15924,
+        "as_name": "BORUSANTELEKOM-AS Vodafone Net Iletisim Hizmetler AS",
+        "bgptools_tags": [
+          "Business Broadband",
+          "Mobile Data/Carrier",
+          "Home ISP",
+          "Internet Critical Infra"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1016632,
+        "asn": 34984,
+        "as_name": "TELLCOM-AS Superonline Iletisim Hizmetleri A.S.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband",
+          "Tranco 10k Host",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1012126,
+        "asn": 47524,
+        "as_name": "AS-TURKSAT Turksat Uydu Haberlesme Kablo TV ve Isletme A.S.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Satellite Internet",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 19302,
+        "asn": 198208,
+        "as_name": "KKTCTELEKOMDAIRESI KKTC Telekom",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 50282,
+        "asn": 202130,
+        "as_name": "BIDA-TR1 Bida Teknoloji Hizmetleri A.S.",
+        "bgptools_tags": [
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 50228,
+        "asn": 29399,
+        "as_name": "RAMTEK-AS Ramtek Telekomunikasyon Hizmetleri Sanayi Ve Ticaret Limited Sirketi",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1011098,
+        "asn": 206271,
+        "as_name": "FATIHUNLU-TR Fatih Unlu",
+        "bgptools_tags": [
+          "Personal ASN",
+          "Direct Feed"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 55449,
+        "asn": 206163,
+        "as_name": "TBTNET-TELEKOM TBTNET TELEKOM LTD. STI.",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "United Arab Emirates": {
+    "cc": "AE",
+    "probes": [
+      {
+        "id": 1010104,
+        "asn": 15802,
+        "as_name": "DU-AS1 Emirates Integrated Telecommunications Company PJSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1000245,
+        "asn": 5384,
+        "as_name": "EMIRATES-INTERNET EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 15505,
+        "asn": 15802,
+        "as_name": "DU-AS1 Emirates Integrated Telecommunications Company PJSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1007575,
+        "asn": 15802,
+        "as_name": "DU-AS1 Emirates Integrated Telecommunications Company PJSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1003912,
+        "asn": 15802,
+        "as_name": "DU-AS1 Emirates Integrated Telecommunications Company PJSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64529,
+        "asn": 15802,
+        "as_name": "DU-AS1 Emirates Integrated Telecommunications Company PJSC",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Uzbekistan": {
+    "cc": "UZ",
+    "probes": [
+      {
+        "id": 54747,
+        "asn": 39568,
+        "as_name": "ASIA-WIRELESS ASIA WIRELESS GROUP MChJ QK",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64610,
+        "asn": 59706,
+        "as_name": "RWC \"RUBICON WIRELESS COMMUNICATION\" JSC",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 62043,
+        "asn": 8193,
+        "as_name": "BRM-AS \"Uzbektelekom\" Joint Stock Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 53636,
+        "asn": 43533,
+        "as_name": "ASGALSTELECOM OOO \"Gals Telecom\"",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 65722,
+        "asn": 8193,
+        "as_name": "BRM-AS \"Uzbektelekom\" Joint Stock Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64742,
+        "asn": 8193,
+        "as_name": "BRM-AS \"Uzbektelekom\" Joint Stock Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1018530,
+        "asn": 8193,
+        "as_name": "BRM-AS \"Uzbektelekom\" Joint Stock Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Venezuela": {
+    "cc": "VE",
+    "probes": [
+      {
+        "id": 1006771,
+        "asn": 269832,
+        "as_name": "AS269832 - MDS TELECOM C.A.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 61625,
+        "asn": 269730,
+        "as_name": "AS269730 - TECNOVEN SERVICES CA",
+        "bgptools_tags": [
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 62891,
+        "asn": 264628,
+        "as_name": "AS264628 - CORPORACION FIBEX TELECOM, C.A.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 61233,
+        "asn": 269820,
+        "as_name": "AS269820 - FULL DATA COMUNICACIONES C.A.",
+        "bgptools_tags": [],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 32877,
+        "asn": 61461,
+        "as_name": "AS61461 - Airtek Solutions C.A.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 65232,
+        "asn": 263703,
+        "as_name": "AS263703 - VIGINET C.A",
+        "bgptools_tags": [
+          "Business Broadband",
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 63075,
+        "asn": 269750,
+        "as_name": "AS269750 - Gandalf Comunicaciones C.A.",
+        "bgptools_tags": [
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64466,
+        "asn": 21826,
+        "as_name": "AS21826 - Corporacion Telemic C.A.",
+        "bgptools_tags": [
+          "Home ISP",
+          "Business Broadband"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 60458,
+        "asn": 263771,
+        "as_name": "AS263771 - IP NET, C.A.",
+        "bgptools_tags": [
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1016673,
+        "asn": 264778,
+        "as_name": "AS264778 - TotalCom Venezuela C.A.",
+        "bgptools_tags": [
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  },
+  "Vietnam": {
+    "cc": "VN",
+    "probes": [
+      {
+        "id": 1008882,
+        "asn": 7552,
+        "as_name": "VIETEL-AS-AP - Viettel Group",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1009020,
+        "asn": 45899,
+        "as_name": "VNPT-AS-VN - VNPT Corp",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Server Hosting",
+          "Tranco 10k Host",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 64251,
+        "asn": 18403,
+        "as_name": "FPT-VN - FPT Telecom Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 20750,
+        "asn": 131429,
+        "as_name": "MOBIFONE-AS-VN - MOBIFONE Corporation",
+        "bgptools_tags": [
+          "Home ISP"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1000379,
+        "asn": 45899,
+        "as_name": "VNPT-AS-VN - VNPT Corp",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Server Hosting",
+          "Tranco 10k Host",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 55753,
+        "asn": 7552,
+        "as_name": "VIETEL-AS-AP - Viettel Group",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1006856,
+        "asn": 45899,
+        "as_name": "VNPT-AS-VN - VNPT Corp",
+        "bgptools_tags": [
+          "Home ISP",
+          "Mobile Data/Carrier",
+          "Business Broadband",
+          "Server Hosting",
+          "Tranco 10k Host",
+          "Tor services"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1018393,
+        "asn": 18403,
+        "as_name": "FPT-VN - FPT Telecom Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 1017949,
+        "asn": 18403,
+        "as_name": "FPT-VN - FPT Telecom Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      },
+      {
+        "id": 54440,
+        "asn": 18403,
+        "as_name": "FPT-VN - FPT Telecom Company",
+        "bgptools_tags": [
+          "Home ISP",
+          "Tranco 10k Host",
+          "Validating RPKI ROV"
+        ],
+        "ipv4_works_tag": true
+      }
+    ]
+  }
+}
