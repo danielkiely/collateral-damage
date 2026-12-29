@@ -1,6 +1,7 @@
 """
-Section 5.1 (WebTunnel) and Table 2 (edge networks) from the committed data. Table 8 (obfs4)
-needs the obfs4 bridge list, which we do not publish.
+Section 5.1 (WebTunnel), Table 2 (edge networks) and Table 8 (obfs4). Only Table 2's data is
+published: the WebTunnel and obfs4 steps need Tor bridge data, which we do not publish, and
+print a notice when it is missing.
 
     python tables.py      # run from additional-analysis/
 """
@@ -11,9 +12,15 @@ import tempfile
 
 import duckdb
 
+NOT_PUBLISHED = ("Not reproducible: needs Tor bridge data, which we do not publish "
+                 "(see the paper's Ethical Considerations appendix).")
+
 
 def webtunnel():
     print("== WebTunnel (Section 5.1)")
+    if not os.path.exists("webtunnel_test_results.csv"):
+        print(NOT_PUBLISHED)
+        return
     hosts = """(select result, regexp_extract(bridgeline, 'url=https://([^/]+)/', 1) as host
                 from 'webtunnel_test_results.csv')"""
     print(duckdb.sql(f"select result, count(*) n from {hosts} group by result order by result"))
@@ -39,9 +46,8 @@ def edge_networks():
 def obfs4():
     print("== Table 8: services co-hosted with obfs4 bridges")
     bridges = "external-data/obfs4/bridges-obfs4-ipport.txt"
-    if not os.path.exists(bridges):
-        print("Not reproducible: needs the obfs4 bridge list, which we do not publish "
-              "(see the paper's Ethical Considerations appendix).")
+    if not (os.path.exists(bridges) and os.path.exists("obfs4-info.tar.gz")):
+        print(NOT_PUBLISHED)
         return
     with tempfile.TemporaryDirectory() as tmp:
         with tarfile.open("obfs4-info.tar.gz") as t:

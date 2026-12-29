@@ -14,12 +14,13 @@ Privacy Enhancing Technologies (PoPETs), 2027.
 
 The artifact contains:
 
-- The crawler used in Section 6: it visits each country's top 1,000 sites through a VPN exit
+- The crawler used in Section 5.3 and Section 6: it visits each country's top 1,000 sites through a VPN exit
   in that country, records embedded web objects and the provider hosting each object, and takes
   screenshots while a provider's IP ranges are blocked with nftables.
 - The VPN validation code (Appendix A): DNS and TLS-certificate comparisons against
   residential RIPE Atlas probes.
-- The collected data behind every figure and table in Sections 5 and 6 and Appendices A and B.
+- The collected data behind the figures and tables in Sections 5 and 6 and Appendices A and B,
+  except the Tor bridge data (see below).
 - Scripts that regenerate those figures and tables from the data.
 
 ### Security/Privacy Issues and Ethical Concerns
@@ -30,8 +31,10 @@ The artifact contains:
 - The demo visits ten popular, benign sites (`demo/domains.csv`). The full domain lists
   (`external-data/domain_lists/domains.csv`) contain adult, gambling and piracy sites that are
   popular in the studied countries.
-- We do not publish the list of Tor obfs4 bridges used for Table 8, as described in the
-  paper's Ethical Considerations appendix.
+- We do not publish network addresses or other identifying information for Tor bridges, as
+  described in the paper's Ethical Considerations appendix. This covers the WebTunnel test
+  results (Section 5.1) and the obfs4 bridge list, Censys host records and co-hosted services
+  (Table 8 and Appendix B). The scripts that collected and analyzed them are included.
 
 ## Basic Requirements
 
@@ -75,14 +78,14 @@ threads), 32 GB RAM, 1 Gbit/s Ethernet, Ubuntu 26.04, 12 concurrent Chrome insta
 
 ### Accessibility
 
-https://github.com/danielkiely/collateral-damage/tree/v1.1
+https://github.com/danielkiely/collateral-damage/tree/v1.2
 
 ### Set Up the Environment
 
 ```bash
 git clone https://github.com/danielkiely/collateral-damage.git
 cd collateral-damage
-git checkout v1.1
+git checkout v1.2
 docker build -t collateral-damage .
 ```
 
@@ -122,10 +125,21 @@ runs the same pipeline on ten sites.
 #### Main Result 2: Blocking edge-based CRSes causes little collateral damage
 
 No listed WebTunnel bridge is on the CrUX top million (Section 5.1). Few popular sites are
-hosted in the address space of the 18 edge networks (Table 2). Few services run next to
-obfs4 bridges (Table 8). [Experiment 1](#experiment-1-regenerate-the-papers-figures-and-tables)
-prints the numbers for Section 5.1 and Table 2. Table 8 is not reproducible (see
+hosted in the address space of the 18 edge networks (Table 2). No top site in the 16
+countries loads objects from `cdn.sstatic.net`, Snowflake's domain front (Section 5.3).
+Few services run next to obfs4 bridges (Table 8).
+[Experiment 1](#experiment-1-regenerate-the-papers-figures-and-tables) reproduces Table 2 and
+the Section 5.3 count. The WebTunnel and obfs4 results are not reproducible (see
 [Limitations](#limitations)).
+
+Section 5.3 uses the same crawl as Section 6.2: we searched the `url` column of
+`results/WebObjects/web_objects.csv`, which records the embedded objects (images, scripts,
+iframes, etc.) on each country's top 1,000 sites, for `cdn.sstatic.net`. It has no other code
+or data. The check, which prints `0`, is:
+
+```bash
+python -c "import pandas as pd; print(pd.read_csv('results/WebObjects/web_objects.csv').url.str.contains('cdn.sstatic.net', regex=False).sum())"
+```
 
 #### Main Result 3 (validation): The VPN exits see what in-country users see
 
@@ -156,7 +170,8 @@ the committed copies in `results/` and prints `OK` or `DIFFERS` for each.
 | Figures 6-9, Table 3 | `phash/` | `analysis/make_phash_figures.py` |
 | Table 4 | printed; `table4/` | `analysis/residential_probes.py` |
 | Tables 5, 6 | printed; `certs/tls_summary.csv` | `core/validate_tls.py analyze` |
-| Section 5.1, Table 2 | `additional_tables.txt` | `additional-analysis/tables.py` |
+| Table 2 | `additional_tables.txt` | `additional-analysis/tables.py` |
+| Section 5.3 | printed | `grep` in `reproduce.sh` |
 
 The Table 4 step also fetches probe metadata, and Rwanda's measurement results, from the
 public RIPE Atlas and RIPEstat APIs (no key needed).
@@ -220,8 +235,9 @@ docker run --rm -v "$PWD":/artifact collateral-damage \
 - **Censys:** `grab-obfs4-data-from-censys.py` used the Censys Legacy Search API, which was
   retired in September 2026. `get-webhosts-in-IP-range.py` uses the Censys Platform API and
   needs a paid token. Their outputs are included.
-- **Table 8 is not reproducible.** It needs the list of Tor obfs4 bridges, which we do not
-  publish; see the paper's Ethical Considerations appendix.
+- **Section 5.1 (WebTunnel), Table 8 and the obfs4 co-hosted domains (Appendix B) are not
+  reproducible.** They need Tor bridge addresses, which we do not publish; see the paper's
+  Ethical Considerations appendix. `tables.py` prints a notice in their place.
 - **Table 7** (MaxMind and RDAP lookups of the exit IPs) was done by hand. The exit IPs are in
   `results/Certs/rerun/tls_summary.csv`.
 - In `web_objects.csv`, the `vpn ip` of the Belarus rows is `host`: the crawler read its IP

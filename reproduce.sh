@@ -40,7 +40,10 @@ python core/validate_tls.py -l "$OUT/certs/certs.log" -o "$OUT/certs" analyze
 check "$OUT/certs/tls_summary.csv" results/Certs/rerun/tls_summary.csv
 python -c "import pandas as pd; print(pd.read_csv('$OUT/certs/tls_summary.csv')[['country', 'all_three_match', 'issuer_match', 'issuer_org_match']].to_string(index=False))"
 
-echo "== Section 5.1, Table 2"
+echo "== Section 5, Appendix B"
 python additional-analysis/tables.py | tee "$OUT/additional_tables.txt"
+
+echo "== Section 5.3: web objects from cdn.sstatic.net (Snowflake's front)"
+python -c "import pandas as pd; print(pd.read_csv('results/WebObjects/web_objects.csv').url.str.contains('cdn.sstatic.net', regex=False).sum())"
 
 echo "Done. Outputs in $OUT/"
